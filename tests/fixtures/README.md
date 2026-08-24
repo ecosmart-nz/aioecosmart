@@ -12,7 +12,7 @@ public market data.
 
 | Field | Committed value |
 |---|---|
-| `accountRef` | `ACC-000000` |
+| `accountRef` | `ACC-000000` (and `ACC-000001` in `me_no_icps.json`) |
 | any ICP identifier | `0000123456AB123` |
 | `label` | `redacted` |
 | `keyPrefix` | `ecos_live_abcd1234` |
@@ -22,7 +22,7 @@ public market data.
 | File | Endpoint | Notes |
 |---|---|---|
 | `me.json` | `GET /me` | Key carrying one ICP |
-| `me_no_icps.json` | `GET /me` | A real key whose `allowedIcps` is empty — what a key minted before switch-in completes looks like |
+| `me_no_icps.json` | `GET /me` | A real key whose `allowedIcps` is empty — what a key minted before switch-in completes looks like. Recorded from a **different** real account from `me.json`, and redacted to a different `accountRef` to keep it that way: the integration keys its config entry on `accountRef`, so collapsing two accounts into one identifier would quietly make any duplicate-abort test prove itself |
 | `spot.json` | `GET /gxps/BOB1101/spot` | Fresh, `isStale` false |
 | `spot_history.json` | `GET /gxps/BOB1101/spot/history?hours=6` | 68 points |
 | `forecast.json` | `GET /gxps/BOB1101/forecast?hours=48` | `horizonHours` 48, `coveredHours` 34 |

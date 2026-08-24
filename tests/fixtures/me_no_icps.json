@@ -1,7 +1,7 @@
 {
   "keyPrefix": "ecos_live_abcd1234",
   "label": "redacted",
-  "accountRef": "ACC-000000",
+  "accountRef": "ACC-000001",
   "allowedIcps": [],
   "rateLimitPerMinute": 120,
   "createdAt": "2026-08-17T07:10:41.786117Z",
