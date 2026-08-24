@@ -1,0 +1,92 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "aioecosmart"
+version = "0.1.0"
+description = "Async client for the Ecosmart price API (New Zealand wholesale electricity spot prices and forecasts)."
+readme = "README.md"
+requires-python = ">=3.13"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Ecosmart New Zealand Limited", email = "info@ecosmart.co.nz" }]
+keywords = ["ecosmart", "electricity", "spot price", "new zealand", "home assistant"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Framework :: AsyncIO",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Home Automation",
+  "Typing :: Typed",
+]
+dependencies = ["aiohttp>=3.11", "mashumaro>=3.13"]
+
+# One place for the repository location. The GitHub org name is still provisional
+# (see plans/home-assistant-core-plan.md wave 1) -- change it here and nowhere else.
+[project.urls]
+Homepage = "https://github.com/ecosmart-nz/aioecosmart"
+Issues = "https://github.com/ecosmart-nz/aioecosmart/issues"
+Changelog = "https://github.com/ecosmart-nz/aioecosmart/blob/main/CHANGELOG.md"
+
+[dependency-groups]
+dev = [
+  # Test-only ceiling. aioresponses 0.7.9 patches aiohttp's ClientResponse, whose
+  # constructor gained a required `stream_writer` argument in aiohttp 3.14, so the
+  # two cannot be installed together. The library itself supports 3.11 and later --
+  # lift this the moment aioresponses ships 3.14 support.
+  "aiohttp<3.14",
+  "pytest>=8.3",
+  "pytest-asyncio>=0.24",
+  "pytest-cov>=6.0",
+  "aioresponses>=0.7.7",
+  "ruff>=0.8",
+  "mypy>=1.13",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/aioecosmart"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/README.md", "/CHANGELOG.md", "/LICENSE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+addopts = "--strict-markers"
+
+[tool.coverage.run]
+source = ["src/aioecosmart"]
+branch = true
+
+[tool.coverage.report]
+fail_under = 100
+show_missing = true
+exclude_lines = ["pragma: no cover", "if TYPE_CHECKING:"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+target-version = "py313"
+
+[tool.ruff.lint]
+select = [
+  "A", "ASYNC", "B", "C4", "E", "F", "I", "N", "PIE", "PT", "RET", "RUF",
+  "SIM", "T20", "TID", "UP", "W",
+]
+ignore = ["A003"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["aioecosmart"]
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
+warn_unreachable = true
