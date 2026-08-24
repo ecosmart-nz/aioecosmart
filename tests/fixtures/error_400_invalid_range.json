@@ -1,0 +1,4 @@
+{
+  "code": "INVALID_RANGE",
+  "message": "from (2026-08-22) must not be after to (2026-08-20)"
+}

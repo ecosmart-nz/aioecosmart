@@ -1,0 +1,1451 @@
+{
+  "poc": "BOB1101",
+  "from": "2026-08-20",
+  "to": "2026-08-22",
+  "dayCount": 3,
+  "count": 144,
+  "gstRatePercent": 15.0,
+  "source": "EMI FinalEnergyPrices",
+  "points": [
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 1,
+      "startsAt": "2026-08-19T12:00:00Z",
+      "priceDollarsPerMwh": 108.92,
+      "priceCentsPerKwh": 10.892,
+      "priceCentsPerKwhInclGst": 12.5258,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 2,
+      "startsAt": "2026-08-19T12:30:00Z",
+      "priceDollarsPerMwh": 128.31,
+      "priceCentsPerKwh": 12.831,
+      "priceCentsPerKwhInclGst": 14.7557,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 3,
+      "startsAt": "2026-08-19T13:00:00Z",
+      "priceDollarsPerMwh": 127.75,
+      "priceCentsPerKwh": 12.775,
+      "priceCentsPerKwhInclGst": 14.6913,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 4,
+      "startsAt": "2026-08-19T13:30:00Z",
+      "priceDollarsPerMwh": 128.62,
+      "priceCentsPerKwh": 12.862,
+      "priceCentsPerKwhInclGst": 14.7913,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 5,
+      "startsAt": "2026-08-19T14:00:00Z",
+      "priceDollarsPerMwh": 129.15,
+      "priceCentsPerKwh": 12.915,
+      "priceCentsPerKwhInclGst": 14.8523,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 6,
+      "startsAt": "2026-08-19T14:30:00Z",
+      "priceDollarsPerMwh": 128.38,
+      "priceCentsPerKwh": 12.838,
+      "priceCentsPerKwhInclGst": 14.7637,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 7,
+      "startsAt": "2026-08-19T15:00:00Z",
+      "priceDollarsPerMwh": 128.94,
+      "priceCentsPerKwh": 12.894,
+      "priceCentsPerKwhInclGst": 14.8281,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 8,
+      "startsAt": "2026-08-19T15:30:00Z",
+      "priceDollarsPerMwh": 130.38,
+      "priceCentsPerKwh": 13.038,
+      "priceCentsPerKwhInclGst": 14.9937,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 9,
+      "startsAt": "2026-08-19T16:00:00Z",
+      "priceDollarsPerMwh": 131.35,
+      "priceCentsPerKwh": 13.135,
+      "priceCentsPerKwhInclGst": 15.1053,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 10,
+      "startsAt": "2026-08-19T16:30:00Z",
+      "priceDollarsPerMwh": 136.44,
+      "priceCentsPerKwh": 13.644,
+      "priceCentsPerKwhInclGst": 15.6906,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 11,
+      "startsAt": "2026-08-19T17:00:00Z",
+      "priceDollarsPerMwh": 141.76,
+      "priceCentsPerKwh": 14.176,
+      "priceCentsPerKwhInclGst": 16.3024,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 12,
+      "startsAt": "2026-08-19T17:30:00Z",
+      "priceDollarsPerMwh": 129.9,
+      "priceCentsPerKwh": 12.99,
+      "priceCentsPerKwhInclGst": 14.9385,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 13,
+      "startsAt": "2026-08-19T18:00:00Z",
+      "priceDollarsPerMwh": 153.48,
+      "priceCentsPerKwh": 15.348,
+      "priceCentsPerKwhInclGst": 17.6502,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 14,
+      "startsAt": "2026-08-19T18:30:00Z",
+      "priceDollarsPerMwh": 177.8,
+      "priceCentsPerKwh": 17.78,
+      "priceCentsPerKwhInclGst": 20.447,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 15,
+      "startsAt": "2026-08-19T19:00:00Z",
+      "priceDollarsPerMwh": 410.55,
+      "priceCentsPerKwh": 41.055,
+      "priceCentsPerKwhInclGst": 47.2133,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 16,
+      "startsAt": "2026-08-19T19:30:00Z",
+      "priceDollarsPerMwh": 318.66,
+      "priceCentsPerKwh": 31.866,
+      "priceCentsPerKwhInclGst": 36.6459,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 17,
+      "startsAt": "2026-08-19T20:00:00Z",
+      "priceDollarsPerMwh": 206.87,
+      "priceCentsPerKwh": 20.687,
+      "priceCentsPerKwhInclGst": 23.7901,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 18,
+      "startsAt": "2026-08-19T20:30:00Z",
+      "priceDollarsPerMwh": 137.44,
+      "priceCentsPerKwh": 13.744,
+      "priceCentsPerKwhInclGst": 15.8056,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 19,
+      "startsAt": "2026-08-19T21:00:00Z",
+      "priceDollarsPerMwh": 182.48,
+      "priceCentsPerKwh": 18.248,
+      "priceCentsPerKwhInclGst": 20.9852,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 20,
+      "startsAt": "2026-08-19T21:30:00Z",
+      "priceDollarsPerMwh": 154.34,
+      "priceCentsPerKwh": 15.434,
+      "priceCentsPerKwhInclGst": 17.7491,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 21,
+      "startsAt": "2026-08-19T22:00:00Z",
+      "priceDollarsPerMwh": 145.53,
+      "priceCentsPerKwh": 14.553,
+      "priceCentsPerKwhInclGst": 16.736,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 22,
+      "startsAt": "2026-08-19T22:30:00Z",
+      "priceDollarsPerMwh": 131.17,
+      "priceCentsPerKwh": 13.117,
+      "priceCentsPerKwhInclGst": 15.0846,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 23,
+      "startsAt": "2026-08-19T23:00:00Z",
+      "priceDollarsPerMwh": 124.63,
+      "priceCentsPerKwh": 12.463,
+      "priceCentsPerKwhInclGst": 14.3325,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 24,
+      "startsAt": "2026-08-19T23:30:00Z",
+      "priceDollarsPerMwh": 177.52,
+      "priceCentsPerKwh": 17.752,
+      "priceCentsPerKwhInclGst": 20.4148,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 25,
+      "startsAt": "2026-08-20T00:00:00Z",
+      "priceDollarsPerMwh": 156.35,
+      "priceCentsPerKwh": 15.635,
+      "priceCentsPerKwhInclGst": 17.9803,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 26,
+      "startsAt": "2026-08-20T00:30:00Z",
+      "priceDollarsPerMwh": 111.29,
+      "priceCentsPerKwh": 11.129,
+      "priceCentsPerKwhInclGst": 12.7984,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 27,
+      "startsAt": "2026-08-20T01:00:00Z",
+      "priceDollarsPerMwh": 105.96,
+      "priceCentsPerKwh": 10.596,
+      "priceCentsPerKwhInclGst": 12.1854,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 28,
+      "startsAt": "2026-08-20T01:30:00Z",
+      "priceDollarsPerMwh": 41.01,
+      "priceCentsPerKwh": 4.101,
+      "priceCentsPerKwhInclGst": 4.7162,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 29,
+      "startsAt": "2026-08-20T02:00:00Z",
+      "priceDollarsPerMwh": 32.18,
+      "priceCentsPerKwh": 3.218,
+      "priceCentsPerKwhInclGst": 3.7007,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 30,
+      "startsAt": "2026-08-20T02:30:00Z",
+      "priceDollarsPerMwh": 73.57,
+      "priceCentsPerKwh": 7.357,
+      "priceCentsPerKwhInclGst": 8.4606,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 31,
+      "startsAt": "2026-08-20T03:00:00Z",
+      "priceDollarsPerMwh": 107.15,
+      "priceCentsPerKwh": 10.715,
+      "priceCentsPerKwhInclGst": 12.3223,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 32,
+      "startsAt": "2026-08-20T03:30:00Z",
+      "priceDollarsPerMwh": 140.81,
+      "priceCentsPerKwh": 14.081,
+      "priceCentsPerKwhInclGst": 16.1932,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 33,
+      "startsAt": "2026-08-20T04:00:00Z",
+      "priceDollarsPerMwh": 146.87,
+      "priceCentsPerKwh": 14.687,
+      "priceCentsPerKwhInclGst": 16.8901,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 34,
+      "startsAt": "2026-08-20T04:30:00Z",
+      "priceDollarsPerMwh": 138.03,
+      "priceCentsPerKwh": 13.803,
+      "priceCentsPerKwhInclGst": 15.8735,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 35,
+      "startsAt": "2026-08-20T05:00:00Z",
+      "priceDollarsPerMwh": 128.84,
+      "priceCentsPerKwh": 12.884,
+      "priceCentsPerKwhInclGst": 14.8166,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 36,
+      "startsAt": "2026-08-20T05:30:00Z",
+      "priceDollarsPerMwh": 145.95,
+      "priceCentsPerKwh": 14.595,
+      "priceCentsPerKwhInclGst": 16.7843,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 37,
+      "startsAt": "2026-08-20T06:00:00Z",
+      "priceDollarsPerMwh": 156.07,
+      "priceCentsPerKwh": 15.607,
+      "priceCentsPerKwhInclGst": 17.9481,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 38,
+      "startsAt": "2026-08-20T06:30:00Z",
+      "priceDollarsPerMwh": 164.01,
+      "priceCentsPerKwh": 16.401,
+      "priceCentsPerKwhInclGst": 18.8612,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 39,
+      "startsAt": "2026-08-20T07:00:00Z",
+      "priceDollarsPerMwh": 168.22,
+      "priceCentsPerKwh": 16.822,
+      "priceCentsPerKwhInclGst": 19.3453,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 40,
+      "startsAt": "2026-08-20T07:30:00Z",
+      "priceDollarsPerMwh": 136.35,
+      "priceCentsPerKwh": 13.635,
+      "priceCentsPerKwhInclGst": 15.6803,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 41,
+      "startsAt": "2026-08-20T08:00:00Z",
+      "priceDollarsPerMwh": 155.54,
+      "priceCentsPerKwh": 15.554,
+      "priceCentsPerKwhInclGst": 17.8871,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 42,
+      "startsAt": "2026-08-20T08:30:00Z",
+      "priceDollarsPerMwh": 133.35,
+      "priceCentsPerKwh": 13.335,
+      "priceCentsPerKwhInclGst": 15.3353,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 43,
+      "startsAt": "2026-08-20T09:00:00Z",
+      "priceDollarsPerMwh": 145.18,
+      "priceCentsPerKwh": 14.518,
+      "priceCentsPerKwhInclGst": 16.6957,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 44,
+      "startsAt": "2026-08-20T09:30:00Z",
+      "priceDollarsPerMwh": 151.97,
+      "priceCentsPerKwh": 15.197,
+      "priceCentsPerKwhInclGst": 17.4766,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 45,
+      "startsAt": "2026-08-20T10:00:00Z",
+      "priceDollarsPerMwh": 132.88,
+      "priceCentsPerKwh": 13.288,
+      "priceCentsPerKwhInclGst": 15.2812,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 46,
+      "startsAt": "2026-08-20T10:30:00Z",
+      "priceDollarsPerMwh": 134.83,
+      "priceCentsPerKwh": 13.483,
+      "priceCentsPerKwhInclGst": 15.5055,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 47,
+      "startsAt": "2026-08-20T11:00:00Z",
+      "priceDollarsPerMwh": 123.59,
+      "priceCentsPerKwh": 12.359,
+      "priceCentsPerKwhInclGst": 14.2129,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-20",
+      "tradingPeriod": 48,
+      "startsAt": "2026-08-20T11:30:00Z",
+      "priceDollarsPerMwh": 126.32,
+      "priceCentsPerKwh": 12.632,
+      "priceCentsPerKwhInclGst": 14.5268,
+      "priceType": "FINAL",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 1,
+      "startsAt": "2026-08-20T12:00:00Z",
+      "priceDollarsPerMwh": 145.71,
+      "priceCentsPerKwh": 14.571,
+      "priceCentsPerKwhInclGst": 16.7567,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 2,
+      "startsAt": "2026-08-20T12:30:00Z",
+      "priceDollarsPerMwh": 133.26,
+      "priceCentsPerKwh": 13.326,
+      "priceCentsPerKwhInclGst": 15.3249,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 3,
+      "startsAt": "2026-08-20T13:00:00Z",
+      "priceDollarsPerMwh": 133.82,
+      "priceCentsPerKwh": 13.382,
+      "priceCentsPerKwhInclGst": 15.3893,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 4,
+      "startsAt": "2026-08-20T13:30:00Z",
+      "priceDollarsPerMwh": 131.4,
+      "priceCentsPerKwh": 13.14,
+      "priceCentsPerKwhInclGst": 15.111,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 5,
+      "startsAt": "2026-08-20T14:00:00Z",
+      "priceDollarsPerMwh": 130.73,
+      "priceCentsPerKwh": 13.073,
+      "priceCentsPerKwhInclGst": 15.034,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 6,
+      "startsAt": "2026-08-20T14:30:00Z",
+      "priceDollarsPerMwh": 129.41,
+      "priceCentsPerKwh": 12.941,
+      "priceCentsPerKwhInclGst": 14.8822,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 7,
+      "startsAt": "2026-08-20T15:00:00Z",
+      "priceDollarsPerMwh": 133.05,
+      "priceCentsPerKwh": 13.305,
+      "priceCentsPerKwhInclGst": 15.3008,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 8,
+      "startsAt": "2026-08-20T15:30:00Z",
+      "priceDollarsPerMwh": 131.07,
+      "priceCentsPerKwh": 13.107,
+      "priceCentsPerKwhInclGst": 15.0731,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 9,
+      "startsAt": "2026-08-20T16:00:00Z",
+      "priceDollarsPerMwh": 131.6,
+      "priceCentsPerKwh": 13.16,
+      "priceCentsPerKwhInclGst": 15.134,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 10,
+      "startsAt": "2026-08-20T16:30:00Z",
+      "priceDollarsPerMwh": 134.38,
+      "priceCentsPerKwh": 13.438,
+      "priceCentsPerKwhInclGst": 15.4537,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 11,
+      "startsAt": "2026-08-20T17:00:00Z",
+      "priceDollarsPerMwh": 139.84,
+      "priceCentsPerKwh": 13.984,
+      "priceCentsPerKwhInclGst": 16.0816,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 12,
+      "startsAt": "2026-08-20T17:30:00Z",
+      "priceDollarsPerMwh": 144.32,
+      "priceCentsPerKwh": 14.432,
+      "priceCentsPerKwhInclGst": 16.5968,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 13,
+      "startsAt": "2026-08-20T18:00:00Z",
+      "priceDollarsPerMwh": 144.46,
+      "priceCentsPerKwh": 14.446,
+      "priceCentsPerKwhInclGst": 16.6129,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 14,
+      "startsAt": "2026-08-20T18:30:00Z",
+      "priceDollarsPerMwh": 141.66,
+      "priceCentsPerKwh": 14.166,
+      "priceCentsPerKwhInclGst": 16.2909,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 15,
+      "startsAt": "2026-08-20T19:00:00Z",
+      "priceDollarsPerMwh": 145.63,
+      "priceCentsPerKwh": 14.563,
+      "priceCentsPerKwhInclGst": 16.7475,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 16,
+      "startsAt": "2026-08-20T19:30:00Z",
+      "priceDollarsPerMwh": 159.89,
+      "priceCentsPerKwh": 15.989,
+      "priceCentsPerKwhInclGst": 18.3874,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 17,
+      "startsAt": "2026-08-20T20:00:00Z",
+      "priceDollarsPerMwh": 158.64,
+      "priceCentsPerKwh": 15.864,
+      "priceCentsPerKwhInclGst": 18.2436,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 18,
+      "startsAt": "2026-08-20T20:30:00Z",
+      "priceDollarsPerMwh": 126.07,
+      "priceCentsPerKwh": 12.607,
+      "priceCentsPerKwhInclGst": 14.4981,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 19,
+      "startsAt": "2026-08-20T21:00:00Z",
+      "priceDollarsPerMwh": 110.08,
+      "priceCentsPerKwh": 11.008,
+      "priceCentsPerKwhInclGst": 12.6592,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 20,
+      "startsAt": "2026-08-20T21:30:00Z",
+      "priceDollarsPerMwh": 152.12,
+      "priceCentsPerKwh": 15.212,
+      "priceCentsPerKwhInclGst": 17.4938,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 21,
+      "startsAt": "2026-08-20T22:00:00Z",
+      "priceDollarsPerMwh": 101.61,
+      "priceCentsPerKwh": 10.161,
+      "priceCentsPerKwhInclGst": 11.6852,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 22,
+      "startsAt": "2026-08-20T22:30:00Z",
+      "priceDollarsPerMwh": 158.84,
+      "priceCentsPerKwh": 15.884,
+      "priceCentsPerKwhInclGst": 18.2666,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 23,
+      "startsAt": "2026-08-20T23:00:00Z",
+      "priceDollarsPerMwh": 111.14,
+      "priceCentsPerKwh": 11.114,
+      "priceCentsPerKwhInclGst": 12.7811,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 24,
+      "startsAt": "2026-08-20T23:30:00Z",
+      "priceDollarsPerMwh": 119.44,
+      "priceCentsPerKwh": 11.944,
+      "priceCentsPerKwhInclGst": 13.7356,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 25,
+      "startsAt": "2026-08-21T00:00:00Z",
+      "priceDollarsPerMwh": 119.11,
+      "priceCentsPerKwh": 11.911,
+      "priceCentsPerKwhInclGst": 13.6977,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 26,
+      "startsAt": "2026-08-21T00:30:00Z",
+      "priceDollarsPerMwh": 132.32,
+      "priceCentsPerKwh": 13.232,
+      "priceCentsPerKwhInclGst": 15.2168,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 27,
+      "startsAt": "2026-08-21T01:00:00Z",
+      "priceDollarsPerMwh": 105.83,
+      "priceCentsPerKwh": 10.583,
+      "priceCentsPerKwhInclGst": 12.1705,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 28,
+      "startsAt": "2026-08-21T01:30:00Z",
+      "priceDollarsPerMwh": 73.71,
+      "priceCentsPerKwh": 7.371,
+      "priceCentsPerKwhInclGst": 8.4767,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 29,
+      "startsAt": "2026-08-21T02:00:00Z",
+      "priceDollarsPerMwh": 72.85,
+      "priceCentsPerKwh": 7.285,
+      "priceCentsPerKwhInclGst": 8.3778,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 30,
+      "startsAt": "2026-08-21T02:30:00Z",
+      "priceDollarsPerMwh": 50.35,
+      "priceCentsPerKwh": 5.035,
+      "priceCentsPerKwhInclGst": 5.7903,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 31,
+      "startsAt": "2026-08-21T03:00:00Z",
+      "priceDollarsPerMwh": 53.75,
+      "priceCentsPerKwh": 5.375,
+      "priceCentsPerKwhInclGst": 6.1813,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 32,
+      "startsAt": "2026-08-21T03:30:00Z",
+      "priceDollarsPerMwh": 60.5,
+      "priceCentsPerKwh": 6.05,
+      "priceCentsPerKwhInclGst": 6.9575,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 33,
+      "startsAt": "2026-08-21T04:00:00Z",
+      "priceDollarsPerMwh": 108.85,
+      "priceCentsPerKwh": 10.885,
+      "priceCentsPerKwhInclGst": 12.5178,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 34,
+      "startsAt": "2026-08-21T04:30:00Z",
+      "priceDollarsPerMwh": 87.35,
+      "priceCentsPerKwh": 8.735,
+      "priceCentsPerKwhInclGst": 10.0453,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 35,
+      "startsAt": "2026-08-21T05:00:00Z",
+      "priceDollarsPerMwh": 104.1,
+      "priceCentsPerKwh": 10.41,
+      "priceCentsPerKwhInclGst": 11.9715,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 36,
+      "startsAt": "2026-08-21T05:30:00Z",
+      "priceDollarsPerMwh": 83.87,
+      "priceCentsPerKwh": 8.387,
+      "priceCentsPerKwhInclGst": 9.6451,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 37,
+      "startsAt": "2026-08-21T06:00:00Z",
+      "priceDollarsPerMwh": 127.61,
+      "priceCentsPerKwh": 12.761,
+      "priceCentsPerKwhInclGst": 14.6752,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 38,
+      "startsAt": "2026-08-21T06:30:00Z",
+      "priceDollarsPerMwh": 125.86,
+      "priceCentsPerKwh": 12.586,
+      "priceCentsPerKwhInclGst": 14.4739,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 39,
+      "startsAt": "2026-08-21T07:00:00Z",
+      "priceDollarsPerMwh": 121.44,
+      "priceCentsPerKwh": 12.144,
+      "priceCentsPerKwhInclGst": 13.9656,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 40,
+      "startsAt": "2026-08-21T07:30:00Z",
+      "priceDollarsPerMwh": 97.67,
+      "priceCentsPerKwh": 9.767,
+      "priceCentsPerKwhInclGst": 11.2321,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 41,
+      "startsAt": "2026-08-21T08:00:00Z",
+      "priceDollarsPerMwh": 74.71,
+      "priceCentsPerKwh": 7.471,
+      "priceCentsPerKwhInclGst": 8.5917,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 42,
+      "startsAt": "2026-08-21T08:30:00Z",
+      "priceDollarsPerMwh": 60.13,
+      "priceCentsPerKwh": 6.013,
+      "priceCentsPerKwhInclGst": 6.915,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 43,
+      "startsAt": "2026-08-21T09:00:00Z",
+      "priceDollarsPerMwh": 98.68,
+      "priceCentsPerKwh": 9.868,
+      "priceCentsPerKwhInclGst": 11.3482,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 44,
+      "startsAt": "2026-08-21T09:30:00Z",
+      "priceDollarsPerMwh": 92.1,
+      "priceCentsPerKwh": 9.21,
+      "priceCentsPerKwhInclGst": 10.5915,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 45,
+      "startsAt": "2026-08-21T10:00:00Z",
+      "priceDollarsPerMwh": 78.3,
+      "priceCentsPerKwh": 7.83,
+      "priceCentsPerKwhInclGst": 9.0045,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 46,
+      "startsAt": "2026-08-21T10:30:00Z",
+      "priceDollarsPerMwh": 100.98,
+      "priceCentsPerKwh": 10.098,
+      "priceCentsPerKwhInclGst": 11.6127,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 47,
+      "startsAt": "2026-08-21T11:00:00Z",
+      "priceDollarsPerMwh": 91.31,
+      "priceCentsPerKwh": 9.131,
+      "priceCentsPerKwhInclGst": 10.5007,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-21",
+      "tradingPeriod": 48,
+      "startsAt": "2026-08-21T11:30:00Z",
+      "priceDollarsPerMwh": 82.96,
+      "priceCentsPerKwh": 8.296,
+      "priceCentsPerKwhInclGst": 9.5404,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 1,
+      "startsAt": "2026-08-21T12:00:00Z",
+      "priceDollarsPerMwh": 71.69,
+      "priceCentsPerKwh": 7.169,
+      "priceCentsPerKwhInclGst": 8.2444,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 2,
+      "startsAt": "2026-08-21T12:30:00Z",
+      "priceDollarsPerMwh": 86.02,
+      "priceCentsPerKwh": 8.602,
+      "priceCentsPerKwhInclGst": 9.8923,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 3,
+      "startsAt": "2026-08-21T13:00:00Z",
+      "priceDollarsPerMwh": 91.32,
+      "priceCentsPerKwh": 9.132,
+      "priceCentsPerKwhInclGst": 10.5018,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 4,
+      "startsAt": "2026-08-21T13:30:00Z",
+      "priceDollarsPerMwh": 89.6,
+      "priceCentsPerKwh": 8.96,
+      "priceCentsPerKwhInclGst": 10.304,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 5,
+      "startsAt": "2026-08-21T14:00:00Z",
+      "priceDollarsPerMwh": 65.86,
+      "priceCentsPerKwh": 6.586,
+      "priceCentsPerKwhInclGst": 7.5739,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 6,
+      "startsAt": "2026-08-21T14:30:00Z",
+      "priceDollarsPerMwh": 64.12,
+      "priceCentsPerKwh": 6.412,
+      "priceCentsPerKwhInclGst": 7.3738,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 7,
+      "startsAt": "2026-08-21T15:00:00Z",
+      "priceDollarsPerMwh": 61.86,
+      "priceCentsPerKwh": 6.186,
+      "priceCentsPerKwhInclGst": 7.1139,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 8,
+      "startsAt": "2026-08-21T15:30:00Z",
+      "priceDollarsPerMwh": 44.99,
+      "priceCentsPerKwh": 4.499,
+      "priceCentsPerKwhInclGst": 5.1739,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 9,
+      "startsAt": "2026-08-21T16:00:00Z",
+      "priceDollarsPerMwh": 54.3,
+      "priceCentsPerKwh": 5.43,
+      "priceCentsPerKwhInclGst": 6.2445,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 10,
+      "startsAt": "2026-08-21T16:30:00Z",
+      "priceDollarsPerMwh": 48.61,
+      "priceCentsPerKwh": 4.861,
+      "priceCentsPerKwhInclGst": 5.5902,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 11,
+      "startsAt": "2026-08-21T17:00:00Z",
+      "priceDollarsPerMwh": 72.3,
+      "priceCentsPerKwh": 7.23,
+      "priceCentsPerKwhInclGst": 8.3145,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 12,
+      "startsAt": "2026-08-21T17:30:00Z",
+      "priceDollarsPerMwh": 54.77,
+      "priceCentsPerKwh": 5.477,
+      "priceCentsPerKwhInclGst": 6.2986,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 13,
+      "startsAt": "2026-08-21T18:00:00Z",
+      "priceDollarsPerMwh": 70.29,
+      "priceCentsPerKwh": 7.029,
+      "priceCentsPerKwhInclGst": 8.0834,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 14,
+      "startsAt": "2026-08-21T18:30:00Z",
+      "priceDollarsPerMwh": 67.29,
+      "priceCentsPerKwh": 6.729,
+      "priceCentsPerKwhInclGst": 7.7384,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 15,
+      "startsAt": "2026-08-21T19:00:00Z",
+      "priceDollarsPerMwh": 39.24,
+      "priceCentsPerKwh": 3.924,
+      "priceCentsPerKwhInclGst": 4.5126,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 16,
+      "startsAt": "2026-08-21T19:30:00Z",
+      "priceDollarsPerMwh": 15.32,
+      "priceCentsPerKwh": 1.532,
+      "priceCentsPerKwhInclGst": 1.7618,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 17,
+      "startsAt": "2026-08-21T20:00:00Z",
+      "priceDollarsPerMwh": 16.53,
+      "priceCentsPerKwh": 1.653,
+      "priceCentsPerKwhInclGst": 1.901,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 18,
+      "startsAt": "2026-08-21T20:30:00Z",
+      "priceDollarsPerMwh": 38.06,
+      "priceCentsPerKwh": 3.806,
+      "priceCentsPerKwhInclGst": 4.3769,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 19,
+      "startsAt": "2026-08-21T21:00:00Z",
+      "priceDollarsPerMwh": 14.88,
+      "priceCentsPerKwh": 1.488,
+      "priceCentsPerKwhInclGst": 1.7112,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 20,
+      "startsAt": "2026-08-21T21:30:00Z",
+      "priceDollarsPerMwh": 2.27,
+      "priceCentsPerKwh": 0.227,
+      "priceCentsPerKwhInclGst": 0.2611,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 21,
+      "startsAt": "2026-08-21T22:00:00Z",
+      "priceDollarsPerMwh": 2.12,
+      "priceCentsPerKwh": 0.212,
+      "priceCentsPerKwhInclGst": 0.2438,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 22,
+      "startsAt": "2026-08-21T22:30:00Z",
+      "priceDollarsPerMwh": 5.19,
+      "priceCentsPerKwh": 0.519,
+      "priceCentsPerKwhInclGst": 0.5969,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 23,
+      "startsAt": "2026-08-21T23:00:00Z",
+      "priceDollarsPerMwh": 14.53,
+      "priceCentsPerKwh": 1.453,
+      "priceCentsPerKwhInclGst": 1.671,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 24,
+      "startsAt": "2026-08-21T23:30:00Z",
+      "priceDollarsPerMwh": 37.46,
+      "priceCentsPerKwh": 3.746,
+      "priceCentsPerKwhInclGst": 4.3079,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 25,
+      "startsAt": "2026-08-22T00:00:00Z",
+      "priceDollarsPerMwh": 31.76,
+      "priceCentsPerKwh": 3.176,
+      "priceCentsPerKwhInclGst": 3.6524,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 26,
+      "startsAt": "2026-08-22T00:30:00Z",
+      "priceDollarsPerMwh": 37.76,
+      "priceCentsPerKwh": 3.776,
+      "priceCentsPerKwhInclGst": 4.3424,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 27,
+      "startsAt": "2026-08-22T01:00:00Z",
+      "priceDollarsPerMwh": 34.73,
+      "priceCentsPerKwh": 3.473,
+      "priceCentsPerKwhInclGst": 3.994,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 28,
+      "startsAt": "2026-08-22T01:30:00Z",
+      "priceDollarsPerMwh": 8.0,
+      "priceCentsPerKwh": 0.8,
+      "priceCentsPerKwhInclGst": 0.92,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 29,
+      "startsAt": "2026-08-22T02:00:00Z",
+      "priceDollarsPerMwh": 6.26,
+      "priceCentsPerKwh": 0.626,
+      "priceCentsPerKwhInclGst": 0.7199,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 30,
+      "startsAt": "2026-08-22T02:30:00Z",
+      "priceDollarsPerMwh": 15.75,
+      "priceCentsPerKwh": 1.575,
+      "priceCentsPerKwhInclGst": 1.8113,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 31,
+      "startsAt": "2026-08-22T03:00:00Z",
+      "priceDollarsPerMwh": 11.79,
+      "priceCentsPerKwh": 1.179,
+      "priceCentsPerKwhInclGst": 1.3559,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 32,
+      "startsAt": "2026-08-22T03:30:00Z",
+      "priceDollarsPerMwh": 16.2,
+      "priceCentsPerKwh": 1.62,
+      "priceCentsPerKwhInclGst": 1.863,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 33,
+      "startsAt": "2026-08-22T04:00:00Z",
+      "priceDollarsPerMwh": 16.52,
+      "priceCentsPerKwh": 1.652,
+      "priceCentsPerKwhInclGst": 1.8998,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 34,
+      "startsAt": "2026-08-22T04:30:00Z",
+      "priceDollarsPerMwh": 13.74,
+      "priceCentsPerKwh": 1.374,
+      "priceCentsPerKwhInclGst": 1.5801,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 35,
+      "startsAt": "2026-08-22T05:00:00Z",
+      "priceDollarsPerMwh": 17.08,
+      "priceCentsPerKwh": 1.708,
+      "priceCentsPerKwhInclGst": 1.9642,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 36,
+      "startsAt": "2026-08-22T05:30:00Z",
+      "priceDollarsPerMwh": 25.4,
+      "priceCentsPerKwh": 2.54,
+      "priceCentsPerKwhInclGst": 2.921,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 37,
+      "startsAt": "2026-08-22T06:00:00Z",
+      "priceDollarsPerMwh": 58.6,
+      "priceCentsPerKwh": 5.86,
+      "priceCentsPerKwhInclGst": 6.739,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 38,
+      "startsAt": "2026-08-22T06:30:00Z",
+      "priceDollarsPerMwh": 56.5,
+      "priceCentsPerKwh": 5.65,
+      "priceCentsPerKwhInclGst": 6.4975,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 39,
+      "startsAt": "2026-08-22T07:00:00Z",
+      "priceDollarsPerMwh": 65.42,
+      "priceCentsPerKwh": 6.542,
+      "priceCentsPerKwhInclGst": 7.5233,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 40,
+      "startsAt": "2026-08-22T07:30:00Z",
+      "priceDollarsPerMwh": 51.81,
+      "priceCentsPerKwh": 5.181,
+      "priceCentsPerKwhInclGst": 5.9582,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 41,
+      "startsAt": "2026-08-22T08:00:00Z",
+      "priceDollarsPerMwh": 41.27,
+      "priceCentsPerKwh": 4.127,
+      "priceCentsPerKwhInclGst": 4.7461,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 42,
+      "startsAt": "2026-08-22T08:30:00Z",
+      "priceDollarsPerMwh": 47.01,
+      "priceCentsPerKwh": 4.701,
+      "priceCentsPerKwhInclGst": 5.4062,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 43,
+      "startsAt": "2026-08-22T09:00:00Z",
+      "priceDollarsPerMwh": 63.58,
+      "priceCentsPerKwh": 6.358,
+      "priceCentsPerKwhInclGst": 7.3117,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 44,
+      "startsAt": "2026-08-22T09:30:00Z",
+      "priceDollarsPerMwh": 41.14,
+      "priceCentsPerKwh": 4.114,
+      "priceCentsPerKwhInclGst": 4.7311,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 45,
+      "startsAt": "2026-08-22T10:00:00Z",
+      "priceDollarsPerMwh": 50.56,
+      "priceCentsPerKwh": 5.056,
+      "priceCentsPerKwhInclGst": 5.8144,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 46,
+      "startsAt": "2026-08-22T10:30:00Z",
+      "priceDollarsPerMwh": 25.99,
+      "priceCentsPerKwh": 2.599,
+      "priceCentsPerKwhInclGst": 2.9889,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 47,
+      "startsAt": "2026-08-22T11:00:00Z",
+      "priceDollarsPerMwh": 4.9,
+      "priceCentsPerKwh": 0.49,
+      "priceCentsPerKwhInclGst": 0.5635,
+      "priceType": "INTERIM",
+      "computed": false
+    },
+    {
+      "tradingDate": "2026-08-22",
+      "tradingPeriod": 48,
+      "startsAt": "2026-08-22T11:30:00Z",
+      "priceDollarsPerMwh": 10.27,
+      "priceCentsPerKwh": 1.027,
+      "priceCentsPerKwhInclGst": 1.1811,
+      "priceType": "INTERIM",
+      "computed": false
+    }
+  ]
+}

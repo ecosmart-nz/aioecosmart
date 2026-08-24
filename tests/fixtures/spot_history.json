@@ -1,0 +1,418 @@
+{
+  "poc": "BOB1101",
+  "hours": 6,
+  "from": "2026-08-24T06:27:38.888930717Z",
+  "to": "2026-08-24T12:27:38.888930717Z",
+  "count": 68,
+  "gstRatePercent": 15.0,
+  "points": [
+    {
+      "observedAt": "2026-08-24T06:30:00Z",
+      "priceDollarsPerMwh": 115.55,
+      "priceCentsPerKwh": 11.555,
+      "priceCentsPerKwhInclGst": 13.2883
+    },
+    {
+      "observedAt": "2026-08-24T06:35:00Z",
+      "priceDollarsPerMwh": 117.64,
+      "priceCentsPerKwh": 11.764,
+      "priceCentsPerKwhInclGst": 13.5286
+    },
+    {
+      "observedAt": "2026-08-24T06:40:00Z",
+      "priceDollarsPerMwh": 117.6,
+      "priceCentsPerKwh": 11.76,
+      "priceCentsPerKwhInclGst": 13.524
+    },
+    {
+      "observedAt": "2026-08-24T06:45:00Z",
+      "priceDollarsPerMwh": 120.52,
+      "priceCentsPerKwh": 12.052,
+      "priceCentsPerKwhInclGst": 13.8598
+    },
+    {
+      "observedAt": "2026-08-24T06:50:00Z",
+      "priceDollarsPerMwh": 101.23,
+      "priceCentsPerKwh": 10.123,
+      "priceCentsPerKwhInclGst": 11.6415
+    },
+    {
+      "observedAt": "2026-08-24T06:55:00Z",
+      "priceDollarsPerMwh": 100.01,
+      "priceCentsPerKwh": 10.001,
+      "priceCentsPerKwhInclGst": 11.5012
+    },
+    {
+      "observedAt": "2026-08-24T07:00:00Z",
+      "priceDollarsPerMwh": 103.37,
+      "priceCentsPerKwh": 10.337,
+      "priceCentsPerKwhInclGst": 11.8876
+    },
+    {
+      "observedAt": "2026-08-24T07:05:00Z",
+      "priceDollarsPerMwh": 101.37,
+      "priceCentsPerKwh": 10.137,
+      "priceCentsPerKwhInclGst": 11.6576
+    },
+    {
+      "observedAt": "2026-08-24T07:10:00Z",
+      "priceDollarsPerMwh": 73.06,
+      "priceCentsPerKwh": 7.306,
+      "priceCentsPerKwhInclGst": 8.4019
+    },
+    {
+      "observedAt": "2026-08-24T07:15:00Z",
+      "priceDollarsPerMwh": 72.48,
+      "priceCentsPerKwh": 7.248,
+      "priceCentsPerKwhInclGst": 8.3352
+    },
+    {
+      "observedAt": "2026-08-24T07:20:00Z",
+      "priceDollarsPerMwh": 72.43,
+      "priceCentsPerKwh": 7.243,
+      "priceCentsPerKwhInclGst": 8.3295
+    },
+    {
+      "observedAt": "2026-08-24T07:25:00Z",
+      "priceDollarsPerMwh": 63.88,
+      "priceCentsPerKwh": 6.388,
+      "priceCentsPerKwhInclGst": 7.3462
+    },
+    {
+      "observedAt": "2026-08-24T07:30:00Z",
+      "priceDollarsPerMwh": 96.96,
+      "priceCentsPerKwh": 9.696,
+      "priceCentsPerKwhInclGst": 11.1504
+    },
+    {
+      "observedAt": "2026-08-24T07:35:00Z",
+      "priceDollarsPerMwh": 97.33,
+      "priceCentsPerKwh": 9.733,
+      "priceCentsPerKwhInclGst": 11.193
+    },
+    {
+      "observedAt": "2026-08-24T07:40:00Z",
+      "priceDollarsPerMwh": 65.94,
+      "priceCentsPerKwh": 6.594,
+      "priceCentsPerKwhInclGst": 7.5831
+    },
+    {
+      "observedAt": "2026-08-24T07:45:00Z",
+      "priceDollarsPerMwh": 64.31,
+      "priceCentsPerKwh": 6.431,
+      "priceCentsPerKwhInclGst": 7.3957
+    },
+    {
+      "observedAt": "2026-08-24T07:50:00Z",
+      "priceDollarsPerMwh": 63.61,
+      "priceCentsPerKwh": 6.361,
+      "priceCentsPerKwhInclGst": 7.3152
+    },
+    {
+      "observedAt": "2026-08-24T07:55:00Z",
+      "priceDollarsPerMwh": 62.41,
+      "priceCentsPerKwh": 6.241,
+      "priceCentsPerKwhInclGst": 7.1772
+    },
+    {
+      "observedAt": "2026-08-24T08:00:00Z",
+      "priceDollarsPerMwh": 63.36,
+      "priceCentsPerKwh": 6.336,
+      "priceCentsPerKwhInclGst": 7.2864
+    },
+    {
+      "observedAt": "2026-08-24T08:05:00Z",
+      "priceDollarsPerMwh": 62.36,
+      "priceCentsPerKwh": 6.236,
+      "priceCentsPerKwhInclGst": 7.1714
+    },
+    {
+      "observedAt": "2026-08-24T08:10:00Z",
+      "priceDollarsPerMwh": 62.64,
+      "priceCentsPerKwh": 6.264,
+      "priceCentsPerKwhInclGst": 7.2036
+    },
+    {
+      "observedAt": "2026-08-24T08:15:00Z",
+      "priceDollarsPerMwh": 55.5,
+      "priceCentsPerKwh": 5.55,
+      "priceCentsPerKwhInclGst": 6.3825
+    },
+    {
+      "observedAt": "2026-08-24T08:20:00Z",
+      "priceDollarsPerMwh": 61.16,
+      "priceCentsPerKwh": 6.116,
+      "priceCentsPerKwhInclGst": 7.0334
+    },
+    {
+      "observedAt": "2026-08-24T08:25:00Z",
+      "priceDollarsPerMwh": 60.7,
+      "priceCentsPerKwh": 6.07,
+      "priceCentsPerKwhInclGst": 6.9805
+    },
+    {
+      "observedAt": "2026-08-24T08:30:00Z",
+      "priceDollarsPerMwh": 89.07,
+      "priceCentsPerKwh": 8.907,
+      "priceCentsPerKwhInclGst": 10.2431
+    },
+    {
+      "observedAt": "2026-08-24T08:35:00Z",
+      "priceDollarsPerMwh": 56.34,
+      "priceCentsPerKwh": 5.634,
+      "priceCentsPerKwhInclGst": 6.4791
+    },
+    {
+      "observedAt": "2026-08-24T08:40:00Z",
+      "priceDollarsPerMwh": 56.34,
+      "priceCentsPerKwh": 5.634,
+      "priceCentsPerKwhInclGst": 6.4791
+    },
+    {
+      "observedAt": "2026-08-24T08:45:00Z",
+      "priceDollarsPerMwh": 56.0,
+      "priceCentsPerKwh": 5.6,
+      "priceCentsPerKwhInclGst": 6.44
+    },
+    {
+      "observedAt": "2026-08-24T08:50:00Z",
+      "priceDollarsPerMwh": 42.75,
+      "priceCentsPerKwh": 4.275,
+      "priceCentsPerKwhInclGst": 4.9163
+    },
+    {
+      "observedAt": "2026-08-24T08:55:00Z",
+      "priceDollarsPerMwh": 4.88,
+      "priceCentsPerKwh": 0.488,
+      "priceCentsPerKwhInclGst": 0.5612
+    },
+    {
+      "observedAt": "2026-08-24T09:00:00Z",
+      "priceDollarsPerMwh": 102.87,
+      "priceCentsPerKwh": 10.287,
+      "priceCentsPerKwhInclGst": 11.8301
+    },
+    {
+      "observedAt": "2026-08-24T09:05:00Z",
+      "priceDollarsPerMwh": 136.94,
+      "priceCentsPerKwh": 13.694,
+      "priceCentsPerKwhInclGst": 15.7481
+    },
+    {
+      "observedAt": "2026-08-24T09:10:00Z",
+      "priceDollarsPerMwh": 129.79,
+      "priceCentsPerKwh": 12.979,
+      "priceCentsPerKwhInclGst": 14.9259
+    },
+    {
+      "observedAt": "2026-08-24T09:15:00Z",
+      "priceDollarsPerMwh": 99.37,
+      "priceCentsPerKwh": 9.937,
+      "priceCentsPerKwhInclGst": 11.4276
+    },
+    {
+      "observedAt": "2026-08-24T09:25:00Z",
+      "priceDollarsPerMwh": 96.17,
+      "priceCentsPerKwh": 9.617,
+      "priceCentsPerKwhInclGst": 11.0596
+    },
+    {
+      "observedAt": "2026-08-24T09:30:00Z",
+      "priceDollarsPerMwh": 116.47,
+      "priceCentsPerKwh": 11.647,
+      "priceCentsPerKwhInclGst": 13.3941
+    },
+    {
+      "observedAt": "2026-08-24T09:35:00Z",
+      "priceDollarsPerMwh": 89.29,
+      "priceCentsPerKwh": 8.929,
+      "priceCentsPerKwhInclGst": 10.2684
+    },
+    {
+      "observedAt": "2026-08-24T09:40:00Z",
+      "priceDollarsPerMwh": 90.98,
+      "priceCentsPerKwh": 9.098,
+      "priceCentsPerKwhInclGst": 10.4627
+    },
+    {
+      "observedAt": "2026-08-24T09:45:00Z",
+      "priceDollarsPerMwh": 90.91,
+      "priceCentsPerKwh": 9.091,
+      "priceCentsPerKwhInclGst": 10.4547
+    },
+    {
+      "observedAt": "2026-08-24T09:50:00Z",
+      "priceDollarsPerMwh": 85.51,
+      "priceCentsPerKwh": 8.551,
+      "priceCentsPerKwhInclGst": 9.8337
+    },
+    {
+      "observedAt": "2026-08-24T10:00:00Z",
+      "priceDollarsPerMwh": 118.19,
+      "priceCentsPerKwh": 11.819,
+      "priceCentsPerKwhInclGst": 13.5919
+    },
+    {
+      "observedAt": "2026-08-24T10:05:00Z",
+      "priceDollarsPerMwh": 116.57,
+      "priceCentsPerKwh": 11.657,
+      "priceCentsPerKwhInclGst": 13.4056
+    },
+    {
+      "observedAt": "2026-08-24T10:10:00Z",
+      "priceDollarsPerMwh": 99.11,
+      "priceCentsPerKwh": 9.911,
+      "priceCentsPerKwhInclGst": 11.3977
+    },
+    {
+      "observedAt": "2026-08-24T10:15:00Z",
+      "priceDollarsPerMwh": 91.87,
+      "priceCentsPerKwh": 9.187,
+      "priceCentsPerKwhInclGst": 10.5651
+    },
+    {
+      "observedAt": "2026-08-24T10:20:00Z",
+      "priceDollarsPerMwh": 91.78,
+      "priceCentsPerKwh": 9.178,
+      "priceCentsPerKwhInclGst": 10.5547
+    },
+    {
+      "observedAt": "2026-08-24T10:25:00Z",
+      "priceDollarsPerMwh": 73.6,
+      "priceCentsPerKwh": 7.36,
+      "priceCentsPerKwhInclGst": 8.464
+    },
+    {
+      "observedAt": "2026-08-24T10:30:00Z",
+      "priceDollarsPerMwh": 98.62,
+      "priceCentsPerKwh": 9.862,
+      "priceCentsPerKwhInclGst": 11.3413
+    },
+    {
+      "observedAt": "2026-08-24T10:40:00Z",
+      "priceDollarsPerMwh": 73.83,
+      "priceCentsPerKwh": 7.383,
+      "priceCentsPerKwhInclGst": 8.4905
+    },
+    {
+      "observedAt": "2026-08-24T10:45:00Z",
+      "priceDollarsPerMwh": 94.94,
+      "priceCentsPerKwh": 9.494,
+      "priceCentsPerKwhInclGst": 10.9181
+    },
+    {
+      "observedAt": "2026-08-24T10:50:00Z",
+      "priceDollarsPerMwh": 73.14,
+      "priceCentsPerKwh": 7.314,
+      "priceCentsPerKwhInclGst": 8.4111
+    },
+    {
+      "observedAt": "2026-08-24T10:55:00Z",
+      "priceDollarsPerMwh": 45.81,
+      "priceCentsPerKwh": 4.581,
+      "priceCentsPerKwhInclGst": 5.2682
+    },
+    {
+      "observedAt": "2026-08-24T11:00:00Z",
+      "priceDollarsPerMwh": 96.02,
+      "priceCentsPerKwh": 9.602,
+      "priceCentsPerKwhInclGst": 11.0423
+    },
+    {
+      "observedAt": "2026-08-24T11:05:00Z",
+      "priceDollarsPerMwh": 95.42,
+      "priceCentsPerKwh": 9.542,
+      "priceCentsPerKwhInclGst": 10.9733
+    },
+    {
+      "observedAt": "2026-08-24T11:10:00Z",
+      "priceDollarsPerMwh": 95.42,
+      "priceCentsPerKwh": 9.542,
+      "priceCentsPerKwhInclGst": 10.9733
+    },
+    {
+      "observedAt": "2026-08-24T11:15:00Z",
+      "priceDollarsPerMwh": 75.91,
+      "priceCentsPerKwh": 7.591,
+      "priceCentsPerKwhInclGst": 8.7297
+    },
+    {
+      "observedAt": "2026-08-24T11:20:00Z",
+      "priceDollarsPerMwh": 73.62,
+      "priceCentsPerKwh": 7.362,
+      "priceCentsPerKwhInclGst": 8.4663
+    },
+    {
+      "observedAt": "2026-08-24T11:25:00Z",
+      "priceDollarsPerMwh": 72.95,
+      "priceCentsPerKwh": 7.295,
+      "priceCentsPerKwhInclGst": 8.3893
+    },
+    {
+      "observedAt": "2026-08-24T11:30:00Z",
+      "priceDollarsPerMwh": 95.26,
+      "priceCentsPerKwh": 9.526,
+      "priceCentsPerKwhInclGst": 10.9549
+    },
+    {
+      "observedAt": "2026-08-24T11:35:00Z",
+      "priceDollarsPerMwh": 95.26,
+      "priceCentsPerKwh": 9.526,
+      "priceCentsPerKwhInclGst": 10.9549
+    },
+    {
+      "observedAt": "2026-08-24T11:40:00Z",
+      "priceDollarsPerMwh": 76.11,
+      "priceCentsPerKwh": 7.611,
+      "priceCentsPerKwhInclGst": 8.7527
+    },
+    {
+      "observedAt": "2026-08-24T11:45:00Z",
+      "priceDollarsPerMwh": 73.44,
+      "priceCentsPerKwh": 7.344,
+      "priceCentsPerKwhInclGst": 8.4456
+    },
+    {
+      "observedAt": "2026-08-24T11:50:00Z",
+      "priceDollarsPerMwh": 72.28,
+      "priceCentsPerKwh": 7.228,
+      "priceCentsPerKwhInclGst": 8.3122
+    },
+    {
+      "observedAt": "2026-08-24T11:55:00Z",
+      "priceDollarsPerMwh": 66.07,
+      "priceCentsPerKwh": 6.607,
+      "priceCentsPerKwhInclGst": 7.5981
+    },
+    {
+      "observedAt": "2026-08-24T12:00:00Z",
+      "priceDollarsPerMwh": 100.99,
+      "priceCentsPerKwh": 10.099,
+      "priceCentsPerKwhInclGst": 11.6139
+    },
+    {
+      "observedAt": "2026-08-24T12:05:00Z",
+      "priceDollarsPerMwh": 65.57,
+      "priceCentsPerKwh": 6.557,
+      "priceCentsPerKwhInclGst": 7.5406
+    },
+    {
+      "observedAt": "2026-08-24T12:10:00Z",
+      "priceDollarsPerMwh": 65.56,
+      "priceCentsPerKwh": 6.556,
+      "priceCentsPerKwhInclGst": 7.5394
+    },
+    {
+      "observedAt": "2026-08-24T12:15:00Z",
+      "priceDollarsPerMwh": 39.62,
+      "priceCentsPerKwh": 3.962,
+      "priceCentsPerKwhInclGst": 4.5563
+    },
+    {
+      "observedAt": "2026-08-24T12:20:00Z",
+      "priceDollarsPerMwh": 2.0,
+      "priceCentsPerKwh": 0.2,
+      "priceCentsPerKwhInclGst": 0.23
+    }
+  ]
+}

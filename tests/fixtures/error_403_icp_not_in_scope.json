@@ -1,0 +1,4 @@
+{
+  "code": "ICP_NOT_IN_SCOPE",
+  "message": "This key does not carry that ICP. Mint a key that includes it, or check the allowedIcps list on GET /rest/v1/me."
+}

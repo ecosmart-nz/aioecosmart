@@ -1,0 +1,4 @@
+{
+  "code": "UNAUTHORIZED",
+  "message": "Provide a valid key as: Authorization: Bearer ecos_live_..."
+}

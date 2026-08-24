@@ -1,0 +1,129 @@
+{
+  "icp": "0000123456AB123",
+  "poc": "BOB1101",
+  "tradingDate": "2026-08-26",
+  "indicative": true,
+  "source": "WITS",
+  "advisory": "Indicative only: these half-hours come from the WITS wholesale forecast, not a promise and not a retail price. Lines charges, metering, levies and retailer margin are not included.",
+  "publishedAt": "2026-08-24T12:03:00Z",
+  "unavailableReason": null,
+  "cheap": [
+    {
+      "startsAt": "2026-08-25T21:30:00Z",
+      "endsAt": "2026-08-25T22:00:00Z",
+      "tradingPeriod": 20,
+      "priceDollarsPerMwh": 1.06,
+      "priceCentsPerKwh": 0.106,
+      "priceCentsPerKwhInclGst": 0.1219
+    },
+    {
+      "startsAt": "2026-08-25T21:00:00Z",
+      "endsAt": "2026-08-25T21:30:00Z",
+      "tradingPeriod": 19,
+      "priceDollarsPerMwh": 2.43,
+      "priceCentsPerKwh": 0.243,
+      "priceCentsPerKwhInclGst": 0.2795
+    },
+    {
+      "startsAt": "2026-08-25T20:30:00Z",
+      "endsAt": "2026-08-25T21:00:00Z",
+      "tradingPeriod": 18,
+      "priceDollarsPerMwh": 10.16,
+      "priceCentsPerKwh": 1.016,
+      "priceCentsPerKwhInclGst": 1.1684
+    },
+    {
+      "startsAt": "2026-08-25T15:30:00Z",
+      "endsAt": "2026-08-25T16:00:00Z",
+      "tradingPeriod": 8,
+      "priceDollarsPerMwh": 32.96,
+      "priceCentsPerKwh": 3.296,
+      "priceCentsPerKwhInclGst": 3.7904
+    },
+    {
+      "startsAt": "2026-08-25T16:00:00Z",
+      "endsAt": "2026-08-25T16:30:00Z",
+      "tradingPeriod": 9,
+      "priceDollarsPerMwh": 45.5,
+      "priceCentsPerKwh": 4.55,
+      "priceCentsPerKwhInclGst": 5.2325
+    },
+    {
+      "startsAt": "2026-08-25T12:30:00Z",
+      "endsAt": "2026-08-25T13:00:00Z",
+      "tradingPeriod": 2,
+      "priceDollarsPerMwh": 52.62,
+      "priceCentsPerKwh": 5.262,
+      "priceCentsPerKwhInclGst": 6.0513
+    }
+  ],
+  "dear": [
+    {
+      "startsAt": "2026-08-25T18:30:00Z",
+      "endsAt": "2026-08-25T19:00:00Z",
+      "tradingPeriod": 14,
+      "priceDollarsPerMwh": 109.8,
+      "priceCentsPerKwh": 10.98,
+      "priceCentsPerKwhInclGst": 12.627
+    },
+    {
+      "startsAt": "2026-08-25T19:30:00Z",
+      "endsAt": "2026-08-25T20:00:00Z",
+      "tradingPeriod": 16,
+      "priceDollarsPerMwh": 100.28,
+      "priceCentsPerKwh": 10.028,
+      "priceCentsPerKwhInclGst": 11.5322
+    },
+    {
+      "startsAt": "2026-08-25T18:00:00Z",
+      "endsAt": "2026-08-25T18:30:00Z",
+      "tradingPeriod": 13,
+      "priceDollarsPerMwh": 99.01,
+      "priceCentsPerKwh": 9.901,
+      "priceCentsPerKwhInclGst": 11.3862
+    },
+    {
+      "startsAt": "2026-08-25T19:00:00Z",
+      "endsAt": "2026-08-25T19:30:00Z",
+      "tradingPeriod": 15,
+      "priceDollarsPerMwh": 92.74,
+      "priceCentsPerKwh": 9.274,
+      "priceCentsPerKwhInclGst": 10.6651
+    },
+    {
+      "startsAt": "2026-08-25T20:00:00Z",
+      "endsAt": "2026-08-25T20:30:00Z",
+      "tradingPeriod": 17,
+      "priceDollarsPerMwh": 75.85,
+      "priceCentsPerKwh": 7.585,
+      "priceCentsPerKwhInclGst": 8.7228
+    },
+    {
+      "startsAt": "2026-08-25T13:30:00Z",
+      "endsAt": "2026-08-25T14:00:00Z",
+      "tradingPeriod": 4,
+      "priceDollarsPerMwh": 56.91,
+      "priceCentsPerKwh": 5.691,
+      "priceCentsPerKwhInclGst": 6.5447
+    }
+  ],
+  "networkTou": {
+    "category": "RSUC",
+    "network": "COUP",
+    "pricingYear": 2026,
+    "peak": [
+      "07:00\u201311:00 weekdays",
+      "17:00\u201321:00 weekdays"
+    ],
+    "offPeak": [
+      "11:00\u201317:00 weekdays",
+      "21:00\u201307:00 weekdays",
+      "00:00\u201324:00 weekends"
+    ],
+    "shoulder": [],
+    "night": [],
+    "exportCredit": [
+      "17:00\u201321:00 weekdays (1 May\u201330 Sep)"
+    ]
+  }
+}

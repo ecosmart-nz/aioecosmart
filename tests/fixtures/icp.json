@@ -1,0 +1,7 @@
+{
+  "icp": "0000123456AB123",
+  "poc": "BOB1101",
+  "network": "COUP",
+  "priceCategoryCode": "RSUC",
+  "source": "Recorded on this key when it was minted. ecos-prices does not query the registry."
+}

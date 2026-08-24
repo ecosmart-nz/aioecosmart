@@ -1,0 +1,31 @@
+{
+  "icp": "0000123456AB123",
+  "poc": "BOB1101",
+  "tradingDate": "2026-08-26",
+  "indicative": true,
+  "source": "WITS",
+  "advisory": "Indicative only: these half-hours come from the WITS wholesale forecast, not a promise and not a retail price. Lines charges, metering, levies and retailer margin are not included.",
+  "publishedAt": null,
+  "unavailableReason": "Tomorrow's WITS schedule has not been published yet.",
+  "cheap": [],
+  "dear": [],
+  "networkTou": {
+    "category": "RSUC",
+    "network": "COUP",
+    "pricingYear": 2026,
+    "peak": [
+      "07:00\u201311:00 weekdays",
+      "17:00\u201321:00 weekdays"
+    ],
+    "offPeak": [
+      "11:00\u201317:00 weekdays",
+      "21:00\u201307:00 weekdays",
+      "00:00\u201324:00 weekends"
+    ],
+    "shoulder": [],
+    "night": [],
+    "exportCredit": [
+      "17:00\u201321:00 weekdays (1 May\u201330 Sep)"
+    ]
+  }
+}

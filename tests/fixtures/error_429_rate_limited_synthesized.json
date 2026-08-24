@@ -1,0 +1,4 @@
+{
+  "code": "RATE_LIMITED",
+  "message": "This key allows 60 requests a minute. Retry in 4s."
+}
