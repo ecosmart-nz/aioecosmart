@@ -1,0 +1,46 @@
+{
+  "icp": "0000123456AB123",
+  "resolution": "day",
+  "from": "2026-12-01",
+  "to": "2026-12-02",
+  "periods": [],
+  "days": [
+    {
+      "day": "2026-12-01",
+      "importKwh": 12.5,
+      "exportKwh": 2.5,
+      "estimated": false,
+      "quality": "ACTUAL"
+    },
+    {
+      "day": "2026-12-02",
+      "importKwh": 10.25,
+      "exportKwh": 0.0,
+      "estimated": true,
+      "quality": "ESTIMATE"
+    }
+  ],
+  "channels": [
+    {
+      "meterSerial": "EM0000000",
+      "channel": 1,
+      "registerContentCode": "UN",
+      "flowDirection": "X",
+      "periods": [],
+      "days": [
+        {
+          "day": "2026-12-01",
+          "kwh": 12.5,
+          "estimated": false,
+          "quality": "ACTUAL"
+        },
+        {
+          "day": "2026-12-02",
+          "kwh": 10.25,
+          "estimated": true,
+          "quality": "ESTIMATE"
+        }
+      ]
+    }
+  ]
+}

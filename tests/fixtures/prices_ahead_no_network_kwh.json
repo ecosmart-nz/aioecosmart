@@ -1,0 +1,34 @@
+{
+  "icp": "0000123456AB123",
+  "gxp": "TWH0331",
+  "asOf": "2026-11-09T06:40:00Z",
+  "status": "NO_NETWORK_KWH",
+  "coveredTo": "2026-11-09T08:00:00Z",
+  "unavailableReason": "Your network charges by demand, not per kWh",
+  "halfHours": [
+    {
+      "startsAt": "2026-11-09T06:30:00Z",
+      "bucket": null,
+      "allIn": null,
+      "sell": {
+        "centsPerKwh": 11.50
+      }
+    },
+    {
+      "startsAt": "2026-11-09T07:00:00Z",
+      "bucket": null,
+      "allIn": null,
+      "sell": {
+        "centsPerKwh": 9.25
+      }
+    },
+    {
+      "startsAt": "2026-11-09T07:30:00Z",
+      "bucket": null,
+      "allIn": null,
+      "sell": {
+        "centsPerKwh": 8.00
+      }
+    }
+  ]
+}

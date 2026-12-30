@@ -48,3 +48,48 @@ invented from scratch, and no derived file claims to be a recording.
 | `forecast_negative_synthesized.json` | `forecast.json` | First point's three prices negated — no recorded window happened to contain a negative price, and negatives are real and must be tested |
 | `windows_empty_synthesized.json` | `windows.json` | Empty `cheap`/`dear`, `unavailableReason` set |
 | `error_429_rate_limited_synthesized.json` | — | The body `ApiKeyAuthFilter.writeError` produces. Deliberately exhausting a live key's budget against production is not a reasonable way to obtain a fixture |
+
+## Account reads: made up, not recorded from a server
+
+The files below are **not recorded from a server, and stay that way**. A real answer holds
+somebody's own usage and money, and this repository is public.
+
+They were produced on 2026-12-27 by the gateway's own API-key code path, run in an in-memory test: the real key filter, controllers, GST
+arithmetic, totals and key body allow-list, answering over the gateway's own test
+stand-ins for the services behind it. The customer, the usage and the money are made up.
+
+What that means for a test built on them:
+
+- The field names and nesting are what the gateway lets through to a key.
+- The figures come from the test stand-ins, so they need not be consistent with each
+  other or realistic (the Hawke's Bay body carries Orion's daily charge, for instance).
+- How a deployed server differs from the stand-ins is not covered here. It was checked
+  before the release instead: on 2026-12-31 the library read the live server's answers for
+  one home of our own, and each of the 9,615 values matched the answer itself.
+
+Bodies are re-indented with two spaces; number text is otherwise as the gateway wrote it.
+
+| File | Request | Upstream stand-in and what it shows |
+|---|---|---|
+| `rate_now.json` | `GET /icps/{icp}/rate-now` | Orion household, spot live |
+| `rate_now_stale_spot.json` | same | Spot reading stale |
+| `rate_now_no_network_kwh.json` | same | `status` `NO_NETWORK_KWH`: sell price, no all-in price |
+| `prices_ahead.json` | `GET /icps/{icp}/prices-ahead` | Three half hours, one with a negative sell price |
+| `prices_ahead_no_network_kwh.json` | same | `status` `NO_NETWORK_KWH`: sell prices only |
+| `prices_ahead_first_row_unpriced.json` | same | The forecast served without the first row's half hour, as happens when the half hour turns over between the gateway's two calls |
+| `usage_day.json` | `GET /icps/{icp}/usage?resolution=day` | Two days and one meter channel |
+| `usage_hh.json` | `GET /icps/{icp}/usage?resolution=hh` | Two half hours and two meter channels |
+| `spend.json` | `GET /icps/{icp}/spend?from&to` | A billed day, a rated day and an `UNRATED` day, account charges, demand and totals |
+| `balance.json` | `GET /balance` | Two accounts, both in credit |
+| `invoices.json` | `GET /invoices` | One per-ICP bill and one combined bill |
+| `network.json` | `GET /networks/POCO` | The outage contacts |
+| `error_403_scope_missing.json` | `usage` with a prices-only key | `403` |
+| `error_404_icp_not_listed.json` | `usage` for an ICP the key does not list | `404` |
+
+Redactions: every ICP is `0000123456AB123` and the meter serial is `EM0000000`. Account
+ids, account numbers and invoice numbers were already made up. In `spend.json` the demand
+line's `quantity` and `monthFigure` were replaced with round, invented numbers.
+
+`me_all_scopes_synthesized.json` and `me_prices_only_synthesized.json` are `me.json` with
+a `scopes` list added (`["prices","rates","usage","billing"]` and `["prices"]`), the shape
+of the price API's identity response once scopes are deployed.

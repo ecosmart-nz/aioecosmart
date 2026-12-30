@@ -1,0 +1,9 @@
+{
+  "code": "POCO",
+  "name": "Powerco",
+  "outagesContact": {
+    "phone": "0800 27 27 27",
+    "email": null,
+    "website": "https://outages.powerco.co.nz/"
+  }
+}

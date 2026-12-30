@@ -1,0 +1,228 @@
+{
+  "icp": "0000123456AB123",
+  "from": "2026-12-01",
+  "to": "2026-12-03",
+  "days": [
+    {
+      "day": "2026-12-01",
+      "status": "BILLED",
+      "invoiceNumber": "INV-0042",
+      "estimated": false,
+      "importKwh": 12.5,
+      "exportKwh": 2.5,
+      "exGst": {
+        "energy": 10.0,
+        "export": -1.0,
+        "network": 3.0,
+        "levies": 0.2,
+        "metering": 0.5,
+        "fee": 1.0,
+        "other": 0.0,
+        "total": 13.7
+      },
+      "incGst": {
+        "energy": 11.5,
+        "export": -1.15,
+        "network": 3.45,
+        "levies": 0.23,
+        "metering": 0.58,
+        "fee": 1.15,
+        "other": 0.0,
+        "total": 15.76
+      },
+      "billingStatus": "INVOICED",
+      "unratedReason": null,
+      "provisional": false,
+      "lines": [
+        {
+          "entryType": "USAGE",
+          "kind": "ENERGY",
+          "chargeCode": "ENERGY_IN",
+          "componentCode": null,
+          "bucket": "energy",
+          "description": "Energy",
+          "quantity": 12.5,
+          "unit": "kWh",
+          "rate": 0.8,
+          "rateSource": "SPOT",
+          "flowDirection": "X",
+          "exGst": 10.0,
+          "gst": 1.5,
+          "incGst": 11.5,
+          "estimated": false,
+          "displayName": "Energy",
+          "monthFigure": null,
+          "monthDays": null
+        },
+        {
+          "entryType": "USAGE",
+          "kind": "NETWORK",
+          "chargeCode": "V05S-CTRL",
+          "componentCode": "DEMAND",
+          "bucket": "network",
+          "description": "V05S-CTRL",
+          "quantity": 1.0,
+          "unit": "kW",
+          "rate": 3.0,
+          "rateSource": "CARD",
+          "flowDirection": null,
+          "exGst": 3.0,
+          "gst": 0.45,
+          "incGst": 3.45,
+          "estimated": false,
+          "displayName": "Network controlled (V05S-CTRL)",
+          "monthFigure": 30.0,
+          "monthDays": 30
+        }
+      ]
+    },
+    {
+      "day": "2026-12-02",
+      "status": "ESTIMATE",
+      "estimated": true,
+      "importKwh": 10.25,
+      "exportKwh": 0.0,
+      "exGst": {
+        "energy": 8.0,
+        "export": 0.0,
+        "network": 3.0,
+        "levies": 0.2,
+        "metering": 0.5,
+        "fee": 1.0,
+        "other": 0.0,
+        "total": 12.7
+      },
+      "incGst": {
+        "energy": 9.2,
+        "export": 0.0,
+        "network": 3.45,
+        "levies": 0.23,
+        "metering": 0.58,
+        "fee": 1.15,
+        "other": 0.0,
+        "total": 14.61
+      },
+      "billingStatus": "RATED",
+      "unratedReason": null,
+      "provisional": true,
+      "lines": []
+    },
+    {
+      "day": "2026-12-03",
+      "status": "ESTIMATE",
+      "estimated": true,
+      "importKwh": 0.0,
+      "exportKwh": 0.0,
+      "exGst": {
+        "energy": 0.0,
+        "export": 0.0,
+        "network": 0.0,
+        "levies": 0.0,
+        "metering": 0.0,
+        "fee": 0.0,
+        "other": 0.0,
+        "total": 0.0
+      },
+      "incGst": {
+        "energy": 0.0,
+        "export": 0.0,
+        "network": 0.0,
+        "levies": 0.0,
+        "metering": 0.0,
+        "fee": 0.0,
+        "other": 0.0,
+        "total": 0.0
+      },
+      "billingStatus": "UNRATED",
+      "unratedReason": null,
+      "provisional": false,
+      "lines": []
+    }
+  ],
+  "gstRatePercent": 15,
+  "accountCharges": [
+    {
+      "date": "2026-12-01",
+      "accountNumber": "10001",
+      "chargeCode": "RECONNECT",
+      "kind": "FEE",
+      "description": "Remote reconnection",
+      "exGst": 25.0,
+      "gst": 3.75,
+      "incGst": 28.75,
+      "status": "BILLED",
+      "invoiceNumber": "INV-0042"
+    },
+    {
+      "date": "2026-12-02",
+      "exGst": -10.0,
+      "gst": -1.5,
+      "incGst": -11.5,
+      "status": "ESTIMATE"
+    }
+  ],
+  "demand": {
+    "month": "2026-12",
+    "unit": "kVA",
+    "dataThrough": "2026-12-01",
+    "complete": false,
+    "missingDays": [],
+    "provisional": true,
+    "capacity": 15.0,
+    "peakAnytime": {
+      "value": 9.4,
+      "day": "2026-12-01",
+      "start": "18:30"
+    },
+    "headroom": 5.6,
+    "charges": [
+      {
+        "chargeCode": "DEMAND_PEAK",
+        "name": "Peak-time demand",
+        "measured": "highest half hour in peak times",
+        "quantity": 9.4,
+        "rate": 1.2,
+        "rateBasis": "PER_MONTH",
+        "daysHeld": 1,
+        "daysInMonth": 31,
+        "monthExGst": 11.28,
+        "monthIncGst": 12.97,
+        "setBy": [
+          {
+            "day": "2026-12-01",
+            "start": "18:30",
+            "value": 9.4
+          }
+        ]
+      }
+    ]
+  },
+  "totals": {
+    "days": 3,
+    "estimatedDays": 2,
+    "billedDays": 1,
+    "unratedDays": 1,
+    "importKwh": 22.75,
+    "exportKwh": 2.5,
+    "exGst": {
+      "energy": 18.0,
+      "export": -1.0,
+      "network": 6.0,
+      "levies": 0.4,
+      "metering": 1.0,
+      "fee": 2.0,
+      "other": 0.0,
+      "total": 26.4
+    },
+    "incGst": {
+      "energy": 20.7,
+      "export": -1.15,
+      "network": 6.90,
+      "levies": 0.46,
+      "metering": 1.16,
+      "fee": 2.30,
+      "other": 0.0,
+      "total": 30.37
+    }
+  }
+}

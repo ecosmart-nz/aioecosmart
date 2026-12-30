@@ -1,0 +1,66 @@
+{
+  "icp": "0000123456AB123",
+  "resolution": "hh",
+  "from": "2026-12-01",
+  "to": "2026-12-01",
+  "periods": [
+    {
+      "day": "2026-12-01",
+      "tradingPeriod": 1,
+      "importKwh": 0.125,
+      "exportKwh": 0.0,
+      "estimated": false,
+      "quality": "ACTUAL"
+    },
+    {
+      "day": "2026-12-01",
+      "tradingPeriod": 2,
+      "importKwh": 0.0,
+      "exportKwh": 0.25,
+      "estimated": true,
+      "quality": "ESTIMATE"
+    }
+  ],
+  "days": [],
+  "channels": [
+    {
+      "meterSerial": "EM0000000",
+      "channel": 1,
+      "registerContentCode": "UN",
+      "flowDirection": "X",
+      "periods": [
+        {
+          "day": "2026-12-01",
+          "tradingPeriod": 1,
+          "kwh": 0.125,
+          "estimated": false,
+          "quality": "ACTUAL"
+        },
+        {
+          "day": "2026-12-01",
+          "tradingPeriod": 2,
+          "kwh": 0.0,
+          "estimated": true,
+          "quality": "ESTIMATE"
+        }
+      ],
+      "days": []
+    },
+    {
+      "meterSerial": "EM0000000",
+      "channel": 2,
+      "registerContentCode": null,
+      "flowDirection": null,
+      "periods": [
+        {
+          "day": "2026-12-01",
+          "tradingPeriod": 2,
+          "kwh": 0.25,
+          "estimated": true,
+          "quality": "ESTIMATE"
+        }
+      ],
+      "days": []
+    }
+  ]
+}

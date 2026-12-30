@@ -1,0 +1,38 @@
+{
+  "icp": "0000123456AB123",
+  "gxp": "ISL0661",
+  "asOf": "2026-11-09T06:40:00Z",
+  "status": "OK",
+  "coveredTo": null,
+  "unavailableReason": "The price forecast does not cover every half hour to the end of tomorrow.",
+  "halfHours": [
+    {
+      "startsAt": "2026-11-09T06:30:00Z",
+      "bucket": "PEAK",
+      "allIn": null,
+      "sell": null
+    },
+    {
+      "startsAt": "2026-11-09T07:00:00Z",
+      "bucket": "PEAK",
+      "allIn": {
+        "centsExGst": 32.00,
+        "centsIncGst": 36.81
+      },
+      "sell": {
+        "centsPerKwh": 10.00
+      }
+    },
+    {
+      "startsAt": "2026-11-09T07:30:00Z",
+      "bucket": "PEAK",
+      "allIn": {
+        "centsExGst": 20.20,
+        "centsIncGst": 23.24
+      },
+      "sell": {
+        "centsPerKwh": -1.24
+      }
+    }
+  ]
+}
