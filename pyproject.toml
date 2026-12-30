@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "aioecosmart"
-version = "0.1.0"
-description = "Async client for the Ecosmart price API (New Zealand wholesale electricity spot prices and forecasts)."
+version = "0.2.0"
+description = "Async client for the Ecosmart customer API (New Zealand wholesale electricity spot prices, forecasts and your own account)."
 readme = "README.md"
 requires-python = ">=3.13"
 license = "MIT"

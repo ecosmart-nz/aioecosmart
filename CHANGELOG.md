@@ -6,6 +6,28 @@ All notable changes to `aioecosmart` are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-31
+
+The account reads, for a key made with the scopes they need.
+
+### Added
+
+- `rate_now`, `prices_ahead`, `spend`, `usage`, `balance`, `invoices` and `network`, with
+  their typed models, and the `UsageResolution` enum.
+- `Identity.scopes`. A server that does not send it has only prices keys, so it defaults
+  to `["prices"]`.
+- `PricesAhead.should_retry` and `SpendDay.is_unrated`.
+- `EcosmartMissingScopeError` (403 `SCOPE_MISSING`, with `.scope`) and
+  `EcosmartNotFoundError` (404).
+
+### Changed
+
+- `EcosmartUnknownPocError` is now a subclass of `EcosmartNotFoundError`. A 404 raises it
+  only on a `/gxps/` path or with the code `UNKNOWN_POC`; any other 404 raises
+  `EcosmartNotFoundError`.
+- A day the server has not priced yet (`UNRATED`) has `None`, not the 0 on the wire, for
+  its kWh and dollars, and so have totals made only of such days.
+
 ## [0.1.0] - 2026-08-25
 
 First release. Covers the whole published Ecosmart price API (`/rest/v1`).
@@ -26,5 +48,6 @@ First release. Covers the whole published Ecosmart price API (`/rest/v1`).
 - `rate_limit` property carrying the `X-RateLimit-Limit` / `X-RateLimit-Remaining`
   budget from the most recent response that reported one.
 
-[Unreleased]: https://github.com/ecosmart-nz/aioecosmart/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/ecosmart-nz/aioecosmart/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/ecosmart-nz/aioecosmart/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/ecosmart-nz/aioecosmart/releases/tag/v0.1.0
