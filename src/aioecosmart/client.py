@@ -1,4 +1,4 @@
-"""Async client for the Ecosmart price API.
+"""Async client for the Ecosmart customer API.
 
 Deliberately thin: one request per call, no retries, no client-side rate limiting,
 no caching. A consumer such as a Home Assistant coordinator already owns scheduling
@@ -22,7 +22,9 @@ from .const import (
     BASE_URL,
     CODE_ICP_NOT_IN_SCOPE,
     CODE_INVALID_RANGE,
+    CODE_NOT_FOUND,
     CODE_RATE_LIMITED,
+    CODE_SCOPE_MISSING,
     CODE_UNAUTHORIZED,
     CODE_UNKNOWN_POC,
     DEFAULT_FORECAST_HOURS,
@@ -32,12 +34,20 @@ from .const import (
     HEADER_RATE_LIMIT,
     HEADER_RATE_REMAINING,
     HEADER_RETRY_AFTER,
+    PATH_BALANCE,
     PATH_FINAL_PRICES,
     PATH_FORECAST,
     PATH_ICP,
+    PATH_INVOICES,
     PATH_ME,
+    PATH_NETWORK,
+    PATH_PREFIX_GXPS,
+    PATH_PRICES_AHEAD,
+    PATH_RATE_NOW,
+    PATH_SPEND,
     PATH_SPOT,
     PATH_SPOT_HISTORY,
+    PATH_USAGE,
     PATH_WINDOWS,
     USER_AGENT,
 )
@@ -47,17 +57,27 @@ from .exceptions import (
     EcosmartError,
     EcosmartIcpNotInScopeError,
     EcosmartInvalidRangeError,
+    EcosmartMissingScopeError,
+    EcosmartNotFoundError,
     EcosmartRateLimitError,
     EcosmartUnknownPocError,
 )
 from .models import (
+    Balance,
     FinalPrices,
     Forecast,
     Icp,
     Identity,
+    Invoices,
+    Network,
+    PricesAhead,
     RateLimit,
+    RateNow,
+    Spend,
     Spot,
     SpotHistory,
+    Usage,
+    UsageResolution,
     Windows,
 )
 
@@ -65,7 +85,7 @@ _STATUS_ERRORS: dict[int, type[EcosmartError]] = {
     400: EcosmartInvalidRangeError,
     401: EcosmartAuthError,
     403: EcosmartIcpNotInScopeError,
-    404: EcosmartUnknownPocError,
+    404: EcosmartNotFoundError,
     429: EcosmartRateLimitError,
 }
 
@@ -74,6 +94,8 @@ _CODE_ERRORS: dict[str, type[EcosmartError]] = {
     CODE_UNAUTHORIZED: EcosmartAuthError,
     CODE_ICP_NOT_IN_SCOPE: EcosmartIcpNotInScopeError,
     CODE_UNKNOWN_POC: EcosmartUnknownPocError,
+    CODE_NOT_FOUND: EcosmartNotFoundError,
+    CODE_SCOPE_MISSING: EcosmartMissingScopeError,
     CODE_RATE_LIMITED: EcosmartRateLimitError,
 }
 
@@ -105,7 +127,7 @@ def _error_fields(payload: Any) -> tuple[str | None, str | None]:
 
 
 class EcosmartClient:
-    """Talks to the Ecosmart price API.
+    """Talks to the Ecosmart customer API.
 
     Args:
         api_key: A key of the form ``ecos_live_...``, minted by the account holder in
@@ -116,7 +138,7 @@ class EcosmartClient:
             omitted, the client creates its own on first use and closes it in
             :meth:`close`.
         base_url: Override the API root. Useful for a staging deployment or a test
-            double; the seven paths themselves live in :mod:`aioecosmart.const`.
+            double; the paths themselves live in :mod:`aioecosmart.const`.
         request_timeout: Seconds allowed for a single request, end to end.
     """
 
@@ -216,17 +238,21 @@ class EcosmartClient:
             ) from err
 
         if status >= 400:
-            raise self._error_for(status, payload, retry_after)
+            raise self._error_for(status, path, payload, retry_after)
         return payload
 
     @staticmethod
-    def _error_for(status: int, payload: Any, retry_after: int | None) -> EcosmartError:
+    def _error_for(status: int, path: str, payload: Any, retry_after: int | None) -> EcosmartError:
         """Turn an error response into the right exception.
 
         The HTTP status decides, because it is the one part of the response a proxy
         cannot quietly reshape. The body's ``code`` is a cross-check: it is carried on
         the exception, and it picks the class when the status alone is not one this
         API documents.
+
+        Two statuses mean two things and need more than the status. A ``403`` naming
+        ``SCOPE_MISSING`` is about the key, not the ICP. A ``404`` is about a grid exit
+        point only on a ``/gxps/`` path or when the code says so.
         """
         code, message = _error_fields(payload)
         error_type = _STATUS_ERRORS.get(status)
@@ -234,7 +260,22 @@ class EcosmartClient:
             error_type = _CODE_ERRORS.get(code)
         if error_type is None:
             error_type = EcosmartError
+        if status == 403 and code == CODE_SCOPE_MISSING:
+            error_type = EcosmartMissingScopeError
+        if status == 404 and (code == CODE_UNKNOWN_POC or path.startswith(PATH_PREFIX_GXPS)):
+            error_type = EcosmartUnknownPocError
         text = message or f"HTTP {status} from the Ecosmart API"
+        if error_type is EcosmartMissingScopeError:
+            # The body names the scope and carries no message.
+            named = payload.get("scope") if isinstance(payload, dict) else None
+            scope = named if isinstance(named, str) else None
+            wanted = f"the '{scope}' scope" if scope else "a scope this request needs"
+            return EcosmartMissingScopeError(
+                message or f"This API key was not made with {wanted}",
+                status=status,
+                code=code,
+                scope=scope,
+            )
         if error_type is EcosmartRateLimitError:
             return EcosmartRateLimitError(text, status=status, code=code, retry_after=retry_after)
         return error_type(text, status=status, code=code)
@@ -317,3 +358,67 @@ class EcosmartClient:
         """
         payload = await self._get(PATH_WINDOWS, {"icp": icp, "n": str(n)})
         return self._parse(Windows, payload, "windows")
+
+    # ------------------------------------------------------- account reads
+    # Each needs a scope on the key (see ``Identity.scopes``), and none ever sends an
+    # ``account`` parameter: a key reads its owner's own accounts.
+
+    async def rate_now(self, icp: str) -> RateNow:
+        """What ``icp`` pays and earns per kWh right now. Scope: ``rates``."""
+        path = PATH_RATE_NOW.format(icp=quote(icp, safe=""))
+        return self._parse(RateNow, await self._get(path), "rate-now")
+
+    async def prices_ahead(self, icp: str) -> PricesAhead:
+        """Each half hour's price to the end of tomorrow for ``icp``. Scope: ``rates``.
+
+        Check :attr:`~aioecosmart.models.PricesAhead.should_retry`.
+        """
+        path = PATH_PRICES_AHEAD.format(icp=quote(icp, safe=""))
+        return self._parse(PricesAhead, await self._get(path), "prices-ahead")
+
+    async def spend(
+        self, icp: str, from_date: date | None = None, to_date: date | None = None
+    ) -> Spend:
+        """What ``icp`` has cost, day by day. Scope: ``billing``.
+
+        Give both dates (at most 400 days) or neither: the server refuses one alone with
+        a ``400``. With neither, it answers this calendar month to date in New Zealand.
+        A day not priced yet has no figures: see :class:`~aioecosmart.models.SpendDay`.
+        """
+        path = PATH_SPEND.format(icp=quote(icp, safe=""))
+        dates = {"from": from_date, "to": to_date}
+        params = {name: day.isoformat() for name, day in dates.items() if day is not None}
+        return self._parse(Spend, await self._get(path, params or None), "spend")
+
+    async def usage(
+        self,
+        icp: str,
+        from_date: date,
+        to_date: date,
+        resolution: UsageResolution = UsageResolution.DAY,
+    ) -> Usage:
+        """Energy used and exported by ``icp`` between two dates. Scope: ``usage``.
+
+        The server allows 31 days by half hour and 400 days by day, and answers ``400``
+        (:class:`~aioecosmart.exceptions.EcosmartInvalidRangeError`) beyond that.
+        """
+        path = PATH_USAGE.format(icp=quote(icp, safe=""))
+        params = {
+            "from": from_date.isoformat(),
+            "to": to_date.isoformat(),
+            "resolution": resolution.value,
+        }
+        return self._parse(Usage, await self._get(path, params), "usage")
+
+    async def balance(self) -> Balance:
+        """What the customer owes on issued bills, or is in credit by. Scope: ``billing``."""
+        return self._parse(Balance, await self._get(PATH_BALANCE), "balance")
+
+    async def invoices(self) -> Invoices:
+        """The totals of the customer's latest invoices, about a year. Scope: ``billing``."""
+        return self._parse(Invoices, await self._get(PATH_INVOICES), "invoices")
+
+    async def network(self, code: str) -> Network:
+        """A lines company's outage contacts, by participant code. Scope: ``rates``."""
+        path = PATH_NETWORK.format(code=quote(code, safe=""))
+        return self._parse(Network, await self._get(path), "network")

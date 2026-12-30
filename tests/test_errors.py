@@ -1,7 +1,8 @@
 """Every documented API error maps to its own exception.
 
-The bodies here are real: each was recorded by asking production for the failure.
-Only the 429 is derived -- deliberately exhausting a live key's budget is not a
+The price-route bodies here are real: each was recorded by asking production for the
+failure. The scope and unlisted-ICP bodies were made locally (see the fixtures README).
+The 429 is derived -- deliberately exhausting a live key's budget is not a
 reasonable thing to do to a production service, so its body is built from the shape
 ``ApiKeyAuthFilter.writeError`` produces.
 """
@@ -21,6 +22,8 @@ from aioecosmart import (
     EcosmartError,
     EcosmartIcpNotInScopeError,
     EcosmartInvalidRangeError,
+    EcosmartMissingScopeError,
+    EcosmartNotFoundError,
     EcosmartRateLimitError,
     EcosmartUnknownPocError,
 )
@@ -193,3 +196,115 @@ def test_every_exception_inherits_the_base() -> None:
         EcosmartRateLimitError,
     ):
         assert issubclass(error_type, EcosmartError)
+
+
+async def test_403_scope_missing_names_the_scope_and_is_not_an_icp_error(
+    mock_api: aioresponses, load_fixture: Callable[[str], Any]
+) -> None:
+    mock_api.get(
+        f"{BASE}/balance",
+        status=403,
+        payload=load_fixture("error_403_scope_missing"),
+        headers=RATE_HEADERS,
+    )
+    async with EcosmartClient("ecos_live_test") as client:
+        with pytest.raises(EcosmartMissingScopeError) as caught:
+            await client.balance()
+
+    assert caught.value.scope == "usage"
+    assert caught.value.status == 403
+    assert caught.value.code == "SCOPE_MISSING"
+    assert "'usage' scope" in caught.value.message
+    assert not isinstance(caught.value, EcosmartIcpNotInScopeError)
+
+
+@pytest.mark.parametrize("body", [{"code": "SCOPE_MISSING"}, {"code": "SCOPE_MISSING", "scope": 1}])
+async def test_403_scope_missing_without_a_scope_name(
+    mock_api: aioresponses, body: dict[str, Any]
+) -> None:
+    mock_api.get(f"{BASE}/balance", status=403, payload=body)
+    async with EcosmartClient("ecos_live_test") as client:
+        with pytest.raises(EcosmartMissingScopeError) as caught:
+            await client.balance()
+
+    assert caught.value.scope is None
+    assert "scope" in caught.value.message
+
+
+async def test_any_other_403_is_still_an_icp_error(mock_api: aioresponses) -> None:
+    mock_api.get(f"{BASE}/balance", status=403, payload={"code": "SOMETHING_ELSE"})
+    async with EcosmartClient("ecos_live_test") as client:
+        with pytest.raises(EcosmartIcpNotInScopeError):
+            await client.balance()
+
+
+@pytest.mark.parametrize(
+    "body",
+    [{"error": "not_found"}, {"code": "NOT_FOUND", "message": "No such route."}],
+    ids=["from the gateway's ICP check", "from the gateway's route list"],
+)
+async def test_404_on_an_account_route_is_not_an_unknown_grid_exit_point(
+    mock_api: aioresponses, body: dict[str, str]
+) -> None:
+    mock_api.get(f"{BASE}/icps/{ICP}/rate-now", status=404, payload=body)
+    async with EcosmartClient("ecos_live_test") as client:
+        with pytest.raises(EcosmartNotFoundError) as caught:
+            await client.rate_now(ICP)
+
+    assert caught.value.status == 404
+    assert not isinstance(caught.value, EcosmartUnknownPocError)
+
+
+async def test_the_recorded_404_for_an_unlisted_icp(
+    mock_api: aioresponses, load_fixture: Callable[[str], Any]
+) -> None:
+    mock_api.get(
+        f"{BASE}/icps/{ICP}/prices-ahead",
+        status=404,
+        payload=load_fixture("error_404_icp_not_listed"),
+    )
+    async with EcosmartClient("ecos_live_test") as client:
+        with pytest.raises(EcosmartNotFoundError) as caught:
+            await client.prices_ahead(ICP)
+
+    assert type(caught.value) is EcosmartNotFoundError
+
+
+@pytest.mark.parametrize(
+    ("path", "body"),
+    [
+        ("/gxps/XXX9999/spot", {"error": "not_found"}),
+        (f"/icps/{ICP}/rate-now", {"code": "UNKNOWN_POC"}),
+    ],
+    ids=["a grid exit point path", "the UNKNOWN_POC code"],
+)
+async def test_404_that_is_about_a_grid_exit_point(
+    mock_api: aioresponses, path: str, body: dict[str, str]
+) -> None:
+    mock_api.get(f"{BASE}{path}", status=404, payload=body)
+    async with EcosmartClient("ecos_live_test") as client:
+        call = client.spot("XXX9999") if path.startswith("/gxps/") else client.rate_now(ICP)
+        with pytest.raises(EcosmartUnknownPocError) as caught:
+            await call
+
+    assert isinstance(caught.value, EcosmartNotFoundError), "one except catches both"
+
+
+@pytest.mark.parametrize(
+    ("status", "body"),
+    [
+        (502, {"status": "UNAVAILABLE"}),
+        (503, {"code": "KEYS_UNAVAILABLE", "message": "Try again."}),
+        (502, {"code": "UPSTREAM", "message": "The account service did not answer."}),
+    ],
+)
+async def test_an_unavailable_service_is_the_base_error_with_its_status(
+    mock_api: aioresponses, status: int, body: dict[str, str]
+) -> None:
+    mock_api.get(f"{BASE}/invoices", status=status, payload=body)
+    async with EcosmartClient("ecos_live_test") as client:
+        with pytest.raises(EcosmartError) as caught:
+            await client.invoices()
+
+    assert type(caught.value) is EcosmartError
+    assert caught.value.status == status

@@ -6,6 +6,8 @@ from collections.abc import Callable
 from datetime import UTC, datetime, timedelta, timezone
 from typing import Any
 
+import pytest
+
 from aioecosmart import Forecast, Identity, Schedule, Spot, Windows
 
 NZST = timezone(timedelta(hours=12))
@@ -154,3 +156,17 @@ def test_models_are_frozen(load_fixture: Callable[[str], Any]) -> None:
     except AttributeError:
         return
     raise AssertionError("Spot should be immutable")
+
+
+def test_a_key_minted_with_scopes_says_which(load_fixture: Callable[[str], Any]) -> None:
+    identity = Identity.from_dict(load_fixture("me_all_scopes_synthesized"))
+
+    assert identity.scopes == ["prices", "rates", "usage", "billing"]
+
+
+@pytest.mark.parametrize("name", ["me", "me_prices_only_synthesized"])
+def test_a_key_is_prices_only_when_the_server_names_no_other_scope(
+    name: str, load_fixture: Callable[[str], Any]
+) -> None:
+    """Production does not send ``scopes`` yet; every key it has is a prices key."""
+    assert Identity.from_dict(load_fixture(name)).scopes == ["prices"]

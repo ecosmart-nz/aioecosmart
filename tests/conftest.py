@@ -1,8 +1,9 @@
 """Shared test fixtures.
 
-Every JSON file under ``tests/fixtures`` is either a real response recorded from
-``https://api.ecosmart.co.nz/rest/v1`` (redacted) or one derived from a recording;
-see ``tests/fixtures/README.md``.
+A JSON file under ``tests/fixtures`` is a real response recorded from
+``https://api.ecosmart.co.nz/rest/v1`` (redacted), one derived from a recording, or, for
+the account reads, one made locally by the gateway's own code and not recorded from a
+server; ``tests/fixtures/README.md`` says which is which.
 """
 
 from __future__ import annotations

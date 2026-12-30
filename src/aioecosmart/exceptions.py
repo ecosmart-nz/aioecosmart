@@ -3,6 +3,10 @@
 Every failure the API can produce arrives as one of these. They all inherit
 :class:`EcosmartError`, so a caller that only wants "did it work" can catch that one.
 
+A service behind the API being unavailable (``502`` or ``503``, with a body such as
+``{"status":"UNAVAILABLE"}`` or a ``code`` of ``KEYS_UNAVAILABLE`` or ``UPSTREAM``) is
+the base :class:`EcosmartError` with ``status`` set. Retrying later is reasonable.
+
 Note what is *not* an error: a stale spot price, an empty forecast and empty
 cheap/dear window lists are all valid ``200`` responses with the emptiness described
 in the body. Availability logic belongs in the caller, not in an exception handler.
@@ -58,12 +62,49 @@ class EcosmartIcpNotInScopeError(EcosmartError):
     """
 
 
-class EcosmartUnknownPocError(EcosmartError):
+class EcosmartMissingScopeError(EcosmartError):
+    """``403 SCOPE_MISSING`` -- the key was not made with the scope this read needs.
+
+    Scopes are chosen when a key is made, so the remedy is a new key with that scope
+    ticked. This is not an :class:`EcosmartIcpNotInScopeError`.
+
+    Attributes:
+        scope: The scope that is missing, such as ``usage``. ``None`` if the server did
+            not name it.
+    """
+
+    def __init__(
+        self,
+        message: str,
+        *,
+        status: int | None = None,
+        code: str | None = None,
+        scope: str | None = None,
+    ) -> None:
+        super().__init__(message, status=status, code=code)
+        self.scope = scope
+
+
+class EcosmartNotFoundError(EcosmartError):
+    """``404`` -- nothing there for this key.
+
+    The account reads answer an ICP the key does not list this way, exactly as they
+    answer one that does not exist. (:meth:`~aioecosmart.client.EcosmartClient.icp`
+    answers ``403`` and raises :class:`EcosmartIcpNotInScopeError`.)
+    """
+
+
+class EcosmartUnknownPocError(EcosmartNotFoundError):
     """``404 UNKNOWN_POC`` -- no such grid exit point."""
 
 
 class EcosmartInvalidRangeError(EcosmartError):
-    """``400 INVALID_RANGE`` -- ``from`` is after ``to``, or the range exceeds 62 days."""
+    """``400`` -- the server refused the request's parameters.
+
+    ``code`` is ``INVALID_RANGE`` on the price routes (``from`` after ``to``, or more
+    than 62 days of final prices) and ``BAD_REQUEST`` on the account reads (usage is
+    limited to 31 days by half hour and 400 days by day).
+    """
 
 
 class EcosmartRateLimitError(EcosmartError):
