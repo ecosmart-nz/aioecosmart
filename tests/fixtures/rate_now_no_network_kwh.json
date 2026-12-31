@@ -16,25 +16,25 @@
   "gstRatePercent": 15,
   "perKwh": [
     {
-      "code": "RETAIL_FEE",
+      "code": "MARGIN",
       "label": "Our fee",
       "bucket": null,
       "centsExGst": 4.0,
       "movesWithBand": false
     },
     {
-      "code": "LEVY",
+      "code": "EA_LEVY",
       "label": "Levies (EA and Utilities Disputes)",
       "bucket": null,
       "centsExGst": 0.25,
       "movesWithBand": false
     }
   ],
-  "bandPartCentsExGst": null,
+  "bandPartCentsExGst": 4.25,
   "perDay": [
     {
-      "code": "NETWORK_DAILY",
-      "label": "Orion daily charge",
+      "code": "NET_FIXED",
+      "label": "Hawke's Bay daily charge",
       "dollarsExGst": 0.9
     },
     {
@@ -50,7 +50,7 @@
   ],
   "schedule": [],
   "bands": [],
-  "unavailableReason": "This network prices the category by demand, with no per-kWh network charge.",
+  "unavailableReason": "Your network charges by demand, not per kWh",
   "tomorrow": null,
   "spot": {
     "centsExGst": 12.348,
@@ -77,7 +77,7 @@
       "movesWithSpot": true
     },
     {
-      "code": "RETAIL_FEE",
+      "code": "MARGIN",
       "label": "Our fee",
       "bucket": null,
       "centsExGst": 4.00,
@@ -85,7 +85,7 @@
       "movesWithSpot": false
     },
     {
-      "code": "LEVY",
+      "code": "EA_LEVY",
       "label": "Levies (EA and Utilities Disputes)",
       "bucket": null,
       "centsExGst": 0.25,
@@ -99,8 +99,8 @@
   },
   "perDayIncGst": [
     {
-      "code": "NETWORK_DAILY",
-      "label": "Orion daily charge",
+      "code": "NET_FIXED",
+      "label": "Hawke's Bay daily charge",
       "dollarsIncGst": 1.04
     },
     {

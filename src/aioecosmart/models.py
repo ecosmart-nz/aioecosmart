@@ -403,9 +403,10 @@ class NextBand(DataClassDictMixin):
 class Band(DataClassDictMixin):
     """The network time-of-use band now.
 
-    Known ``bucket`` values include ``PEAK``, ``SHOULDER``, ``OFFPEAK`` and
-    ``SUPEROFFPEAK``. ``until`` is ``None`` when the band does not change today or
-    tomorrow.
+    ``bucket`` is ``PEAK``, ``SHOULDER``, ``OFF_PEAK``, ``NIGHT``, ``DAY``,
+    ``WEEKEND`` or ``ALL_DAY``. New ones can be added, so treat any other value as a
+    band you do not know. ``until`` is ``None`` when the band does not change today
+    or tomorrow.
     """
 
     bucket: str | None = None

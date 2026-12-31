@@ -69,10 +69,10 @@ async def test_rate_now(mock_api: aioresponses, load_fixture: Loader) -> None:
     assert now.band.from_ == datetime(2026, 11, 9, 4, tzinfo=UTC)
     assert now.band.until == datetime(2026, 11, 9, 9, tzinfo=UTC)
     assert now.band.next is not None
-    assert now.band.next.bucket == "OFFPEAK"
+    assert now.band.next.bucket == "OFF_PEAK"
     assert now.band.next.label == "Off-peak"
     assert now.band.next.from_ == datetime(2026, 11, 9, 9, tzinfo=UTC)
-    assert now.per_kwh[0].code == "NETWORK"
+    assert now.per_kwh[0].code == "NET_VARIABLE"
     assert now.per_kwh[0].cents_ex_gst == 17.251
     assert now.per_kwh[0].moves_with_band is True
     assert now.per_day[0].dollars_ex_gst == 0.9
@@ -133,7 +133,7 @@ async def test_rate_now_without_a_per_kwh_network_charge_sells_but_has_no_all_in
     assert now.sell is not None
     assert now.sell.cents_per_kwh == 12.35
     assert now.band is None
-    assert now.band_part_cents_ex_gst is None
+    assert now.band_part_cents_ex_gst == 4.25
     assert now.tomorrow is None
     assert now.schedule == []
 

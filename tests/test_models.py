@@ -168,5 +168,5 @@ def test_a_key_minted_with_scopes_says_which(load_fixture: Callable[[str], Any])
 def test_a_key_is_prices_only_when_the_server_names_no_other_scope(
     name: str, load_fixture: Callable[[str], Any]
 ) -> None:
-    """Production does not send ``scopes`` yet; every key it has is a prices key."""
+    """A server that sends no ``scopes`` has only keys that read prices."""
     assert Identity.from_dict(load_fixture(name)).scopes == ["prices"]

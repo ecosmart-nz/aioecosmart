@@ -17,7 +17,7 @@
     "from": "2026-11-09T04:00:00Z",
     "until": "2026-11-09T09:00:00Z",
     "next": {
-      "bucket": "OFFPEAK",
+      "bucket": "OFF_PEAK",
       "label": "Off-peak",
       "from": "2026-11-09T09:00:00Z"
     }
@@ -26,21 +26,21 @@
   "gstRatePercent": 15,
   "perKwh": [
     {
-      "code": "NETWORK",
+      "code": "NET_VARIABLE",
       "label": "Orion network, peak",
       "bucket": "PEAK",
       "centsExGst": 17.251,
       "movesWithBand": true
     },
     {
-      "code": "RETAIL_FEE",
+      "code": "MARGIN",
       "label": "Our fee",
       "bucket": null,
       "centsExGst": 4.0,
       "movesWithBand": false
     },
     {
-      "code": "LEVY",
+      "code": "EA_LEVY",
       "label": "Levies (EA and Utilities Disputes)",
       "bucket": null,
       "centsExGst": 0.25,
@@ -50,7 +50,7 @@
   "bandPartCentsExGst": 21.501,
   "perDay": [
     {
-      "code": "NETWORK_DAILY",
+      "code": "NET_FIXED",
       "label": "Orion daily charge",
       "dollarsExGst": 0.9
     },
@@ -67,15 +67,15 @@
   ],
   "schedule": [
     {
-      "bucket": "OFFPEAK",
+      "bucket": "OFF_PEAK",
       "label": "Off-peak",
       "from": "2026-11-08T11:00:00Z",
       "to": "2026-11-08T14:00:00Z",
       "networkCentsExGst": 0.829
     },
     {
-      "bucket": "SUPEROFFPEAK",
-      "label": "Super off-peak",
+      "bucket": "NIGHT",
+      "label": "Night",
       "from": "2026-11-08T14:00:00Z",
       "to": "2026-11-08T16:00:00Z",
       "networkCentsExGst": 0.0
@@ -109,7 +109,7 @@
       "networkCentsExGst": 17.251
     },
     {
-      "bucket": "OFFPEAK",
+      "bucket": "OFF_PEAK",
       "label": "Off-peak",
       "from": "2026-11-09T09:00:00Z",
       "to": "2026-11-09T11:00:00Z",
@@ -130,22 +130,22 @@
       "hoursText": "5–7 am and 11 am–5 pm, weekdays"
     },
     {
-      "bucket": "OFFPEAK",
+      "bucket": "WEEKEND",
+      "label": "Weekend",
+      "networkCentsExGst": 4.5,
+      "hoursText": "Saturday and Sunday, other hours"
+    },
+    {
+      "bucket": "OFF_PEAK",
       "label": "Off-peak",
       "networkCentsExGst": 0.829,
       "hoursText": "10 pm–3 am, weekdays"
     },
     {
-      "bucket": "SUPEROFFPEAK",
-      "label": "Super off-peak",
+      "bucket": "NIGHT",
+      "label": "Night",
       "networkCentsExGst": 0.0,
       "hoursText": "3–5 am, every day"
-    },
-    {
-      "bucket": "WEEKEND",
-      "label": "Weekend",
-      "networkCentsExGst": 4.5,
-      "hoursText": "Saturday and Sunday, other hours"
     }
   ],
   "unavailableReason": null,
@@ -154,10 +154,24 @@
     "periodsInDay": 48,
     "schedule": [
       {
-        "bucket": "OFFPEAK",
+        "bucket": "OFF_PEAK",
         "label": "Off-peak",
-        "from": "2026-11-09T09:00:00Z",
-        "to": "2026-11-09T11:00:00Z",
+        "from": "2026-11-09T11:00:00Z",
+        "to": "2026-11-09T14:00:00Z",
+        "networkCentsExGst": null
+      },
+      {
+        "bucket": "NIGHT",
+        "label": "Night",
+        "from": "2026-11-09T14:00:00Z",
+        "to": "2026-11-09T16:00:00Z",
+        "networkCentsExGst": null
+      },
+      {
+        "bucket": "SHOULDER",
+        "label": "Shoulder",
+        "from": "2026-11-09T16:00:00Z",
+        "to": "2026-11-09T18:00:00Z",
         "networkCentsExGst": null
       },
       {
@@ -165,6 +179,27 @@
         "label": "Peak",
         "from": "2026-11-09T18:00:00Z",
         "to": "2026-11-09T22:00:00Z",
+        "networkCentsExGst": null
+      },
+      {
+        "bucket": "SHOULDER",
+        "label": "Shoulder",
+        "from": "2026-11-09T22:00:00Z",
+        "to": "2026-11-10T04:00:00Z",
+        "networkCentsExGst": null
+      },
+      {
+        "bucket": "PEAK",
+        "label": "Peak",
+        "from": "2026-11-10T04:00:00Z",
+        "to": "2026-11-10T09:00:00Z",
+        "networkCentsExGst": null
+      },
+      {
+        "bucket": "OFF_PEAK",
+        "label": "Off-peak",
+        "from": "2026-11-10T09:00:00Z",
+        "to": "2026-11-10T11:00:00Z",
         "networkCentsExGst": null
       }
     ]
@@ -194,7 +229,7 @@
       "movesWithSpot": true
     },
     {
-      "code": "NETWORK",
+      "code": "NET_VARIABLE",
       "label": "Orion network, peak",
       "bucket": "PEAK",
       "centsExGst": 17.25,
@@ -202,7 +237,7 @@
       "movesWithSpot": false
     },
     {
-      "code": "RETAIL_FEE",
+      "code": "MARGIN",
       "label": "Our fee",
       "bucket": null,
       "centsExGst": 4.00,
@@ -210,7 +245,7 @@
       "movesWithSpot": false
     },
     {
-      "code": "LEVY",
+      "code": "EA_LEVY",
       "label": "Levies (EA and Utilities Disputes)",
       "bucket": null,
       "centsExGst": 0.25,
@@ -228,7 +263,7 @@
   },
   "perDayIncGst": [
     {
-      "code": "NETWORK_DAILY",
+      "code": "NET_FIXED",
       "label": "Orion daily charge",
       "dollarsIncGst": 1.04
     },
@@ -259,24 +294,24 @@
       "hoursReason": null
     },
     {
-      "bucket": "OFFPEAK",
+      "bucket": "WEEKEND",
+      "label": "Weekend",
+      "centsIncGst": 5.18,
+      "hoursText": "Saturday and Sunday, other hours",
+      "hoursReason": null
+    },
+    {
+      "bucket": "OFF_PEAK",
       "label": "Off-peak",
       "centsIncGst": 0.95,
       "hoursText": "10 pm–3 am, weekdays",
       "hoursReason": null
     },
     {
-      "bucket": "SUPEROFFPEAK",
-      "label": "Super off-peak",
+      "bucket": "NIGHT",
+      "label": "Night",
       "centsIncGst": 0.00,
       "hoursText": "3–5 am, every day",
-      "hoursReason": null
-    },
-    {
-      "bucket": "WEEKEND",
-      "label": "Weekend",
-      "centsIncGst": 5.18,
-      "hoursText": "Saturday and Sunday, other hours",
       "hoursReason": null
     }
   ]

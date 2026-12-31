@@ -6,6 +6,12 @@ All notable changes to `aioecosmart` are recorded here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- The description of `Band` in 0.2.0 named the bands `OFFPEAK` and `SUPEROFFPEAK`, which the API never
+  sends. It sends `PEAK`, `SHOULDER`, `OFF_PEAK`, `NIGHT`, `DAY`, `WEEKEND` and `ALL_DAY`, and may add
+  more. If your code compares with `OFFPEAK`, use `OFF_PEAK`. The library itself works as before.
+
 ## [0.2.0] - 2026-12-31
 
 The account reads, for a key made with the scopes they need.
